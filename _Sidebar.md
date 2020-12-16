@@ -5,8 +5,17 @@
 - [Timeline]()
 
 ## Design
-#### Initial Designs
-####
+#### Initial UI Design
+- [Home Page]()
+- [Algorithm Page]()
+
+#### Refined UI Design
+- [Home Page]()
+- [Algorithm Page]()
+
+#### Software Architecture Design
+- [Original Design]()
+- [Refined Design]()
 
 ## Documentation
 - [Requirements (MoSCoW)]()
