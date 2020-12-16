@@ -1,4 +1,3 @@
-# Plan
 * A web app for visualising matching algorithms through animation
 * Liam Lau
 * 2314991L
