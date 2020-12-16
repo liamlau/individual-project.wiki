@@ -4,7 +4,7 @@
 * 2314991L
 * Sofiat Olaosebikan
 
-Week-by-week plan for the whole project. Update this as you go along.
+Week-by-week plan for the whole project.
 
 ## Winter semester
 
