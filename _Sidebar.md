@@ -16,3 +16,6 @@
 ## Research
 
 ## Dissertation Notes
+
+## Meeting Notes
+- Meeting 0 (02/10/20)
