@@ -1,5 +1,3 @@
-## Pages
-
 - [Home](https://github.com/liamlau/individual-project/wiki)
 - [Project Information](https://github.com/liamlau/individual-project/wiki/Project-Information)
 - [Installation Information](https://github.com/liamlau/individual-project/wiki/Installation-Information)
