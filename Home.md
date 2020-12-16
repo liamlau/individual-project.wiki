@@ -3,13 +3,13 @@ I'm creating this app with [Angular](https://angular.io/). Look at the [Installa
 
 ## 📄 Wiki Structure
 
-### General Information
+### [General Information](https://github.com/liamlau/individual-project/wiki/General-Information-Pages)
 
-### Design
+### [Design](https://github.com/liamlau/individual-project/wiki/Design-Pages)
 
-### Documentation
+### [Documentation](https://github.com/liamlau/individual-project/wiki/Documentation-Pages)
 
-### Research
+### [Research](https://github.com/liamlau/individual-project/wiki/Research-Pages)
 
-### Meeting Notes
+### [Meeting Notes](https://github.com/liamlau/individual-project/wiki/Meeting-Notes-Pages)
 
