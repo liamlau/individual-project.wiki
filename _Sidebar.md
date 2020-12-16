@@ -31,7 +31,7 @@
 - [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
 
-### Code
+#### Code
 - [.github/workflows](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-.github-workflows)
 - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-algorithms)
 - [docs](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-docs)
