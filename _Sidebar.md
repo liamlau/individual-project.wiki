@@ -1,7 +1,3 @@
-
-***
-
-
 ## General Information
 - [Home](https://github.com/liamlau/individual-project/wiki)
 - [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
