@@ -1,1 +1,1 @@
-Status Report
+We were required to produce a status report for December 18 2020. Below is the pdf and screenshots of my LaTeX report.
