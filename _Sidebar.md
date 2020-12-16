@@ -18,4 +18,11 @@
 ## Dissertation Notes
 
 ## Meeting Notes
-- Meeting 0 (02/10/20)
+- [Initial Meeting - 02/10/20]()
+- [Meeting 2 - 06/10/20]()
+- [Meeting 3 - 13/10/20]()
+- [Meeting 4 - 20/10/20]()
+- [Meeting 5 - 27/10/20]()
+- [Meeting 6 - 10/11/20]()
+- [Meeting 7 - 24/11/20]()
+- [Meeting 8 - 01/12/20]()
