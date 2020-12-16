@@ -6,6 +6,13 @@
 * [Development Plan]()
 * [To-Do List]()
 
+## Design
+
+## Development
+
 ## Documentation
 * [Developer Guide]()
 
+## Research
+
+## Dissertation Notes
