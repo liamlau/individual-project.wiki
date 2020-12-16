@@ -7,15 +7,15 @@
 
 
 ## Design
-#### Initial Thoughts
+### Initial Thoughts
 - [Development Ideas]()
 - [Broad Plan]()
 
-#### Initial UI Design
+### Initial UI Design
 - [Home Page]()
 - [Algorithm Page]()
 
-#### Refined UI Design
+### Refined UI Design
 - [Home Page]()
 - [Algorithm Page]()
 
