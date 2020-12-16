@@ -5,15 +5,15 @@
 - [Timeline]()
 
 ## Design
-##### Initial UI Design
+#### Initial UI Design
 - [Home Page]()
 - [Algorithm Page]()
 
-##### Refined UI Design
+#### Refined UI Design
 - [Home Page]()
 - [Algorithm Page]()
 
-##### Software Architecture Design
+#### Software Architecture Design
 - [Original Design]()
 - [Refined Design]()
 
