@@ -5,9 +5,6 @@
 - [Timeline]()
 
 
-***
-
-
 ## Design
 #### Initial UI Design
 - [Home Page]()
@@ -20,9 +17,6 @@
 #### Software Architecture Design
 - [Original Design]()
 - [Refined Design]()
-
-
-***
 
 
 ## Documentation
