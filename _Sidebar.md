@@ -1,4 +1,4 @@
-## General Information
+# General Information
 - [Home](https://github.com/liamlau/individual-project/wiki)
 - [Project Information]()
 - [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
