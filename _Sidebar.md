@@ -1,21 +1,18 @@
-## Getting Started
-* [Home](https://github.com/liamlau/individual-project/wiki)
-* [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
-
-## Progress
-* [Development Plan]()
-* [To-Do List]()
+## General Information
+- [Home](https://github.com/liamlau/individual-project/wiki)
+- [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
+- [Development Plan]()
+- [Timeline]()
 
 ## Design
 
 ## Development
 
 ## Documentation
-* [Developer Guide]()
+- [Developer Guide]()
 
 ## Research
-
-## Dissertation Notes
+- 
 
 ## Meeting Notes
 - [Initial Meeting - 02/10/20]()
