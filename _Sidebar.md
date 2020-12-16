@@ -31,6 +31,10 @@
 - [e2e]()
 - [progress]()
 - [src]()
+    - [app]()
+    - [assets]()
+    - [environments]()
+    - [Miscellaneous Files]()
 - [Miscellaneous Files]()
 
 ## Research
