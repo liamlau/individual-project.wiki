@@ -1,11 +1,16 @@
 ## General Information
 - [Home](https://github.com/liamlau/individual-project/wiki)
+- [Project Information]()
 - [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
 - [Development Plan]()
 - [Timeline]()
 
 
 ## Design
+#### Initial Thoughts
+- [Development Ideas]()
+- [Broad Plan]()
+
 #### Initial UI Design
 - [Home Page]()
 - [Algorithm Page]()
@@ -20,9 +25,10 @@
 
 
 ## Documentation
+- [Initial Ideas]()
 - [Requirements (MoSCoW)]()
-- [Development Log]()
 - [Documentation Guide]()
+- [Continuous Integration]()
 
 #### Code
 - [.github/workflows]()
@@ -38,7 +44,12 @@
 - [Miscellaneous Files]()
 
 ## Research
-- 
+- [Angular]()
+- [Animation]()
+- [Web App Layout]()
+- [Similar Apps]()
+- [Stable Marriage Algorithm]()
+- [Hospital-Residents Algorithm]()
 
 ## Meeting Notes
 - [Initial Meeting - 02/10/20]()
