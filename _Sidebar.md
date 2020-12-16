@@ -1,4 +1,4 @@
-## **General Information**
+## General Information
 - [Home](https://github.com/liamlau/individual-project/wiki)
 - [Project Information]()
 - [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
@@ -19,7 +19,7 @@
 - [Home Page]()
 - [Algorithm Page]()
 
-#### Software Architecture Design
+### Software Architecture Design
 - [Original Design]()
 - [Refined Design]()
 
@@ -30,7 +30,7 @@
 - [Documentation Guide]()
 - [Continuous Integration]()
 
-#### Code
+### Code
 - [.github/workflows]()
 - [algorithms]()
 - [docs]()
