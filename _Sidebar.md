@@ -59,6 +59,6 @@
 - [Meeting 5 - 27/10/20](https://github.com/liamlau/individual-project/wiki/Meeting-5-(27-October-2020))
 - [Meeting 6 - 10/11/20](https://github.com/liamlau/individual-project/wiki/Meeting-6-(10-November-2020))
 - [Meeting 7 - 24/11/20](https://github.com/liamlau/individual-project/wiki/Meeting-7-(24-November-2020))
-- [Meeting 8 - 01/12/20](https://github.com/liamlau/individual-project/wiki/Meeting-7-(1-December-2020))
+- [Meeting 8 - 01/12/20](https://github.com/liamlau/individual-project/wiki/Meeting-8-(1-December-2020))
 
 ***
