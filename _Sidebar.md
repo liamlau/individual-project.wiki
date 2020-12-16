@@ -1,11 +1,11 @@
-#### Getting Started
+### Getting Started
 * [Home](https://github.com/liamlau/individual-project/wiki)
 * [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
 
-#### Progress
+### Progress
 * [Development Plan]()
 * [To-Do List]()
 
-#### Documentation
+### Documentation
 * [Developer Guide]()
 
