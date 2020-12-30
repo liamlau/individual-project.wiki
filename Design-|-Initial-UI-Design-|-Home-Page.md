@@ -7,4 +7,4 @@
 ![Desktop - 2 (1)](https://user-images.githubusercontent.com/3074923/103368086-9771ee80-4abe-11eb-91e4-e0a6c915091e.png)
 
 ## Implemented Design
-![image](https://user-images.githubusercontent.com/3074923/103368235-f9325880-4abe-11eb-9392-f6b84b00c0b9.png)
+![image](https://user-images.githubusercontent.com/3074923/103368314-2121bc00-4abf-11eb-8d07-5a69a376a402.png)
