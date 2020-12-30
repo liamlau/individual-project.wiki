@@ -1,4 +1,4 @@
-### Supervisor: Sofiat Olaosebikan
+## Supervisor: Sofiat Olaosebikan
 
 ### Description of the Project
 
