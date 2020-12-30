@@ -1,5 +1,3 @@
-## Initial Design Wireframes (Home Page)
-
 ### Home Page
 ![Desktop - 1 (1)](https://user-images.githubusercontent.com/3074923/103368085-96d95800-4abe-11eb-8562-4bb157f7a9e9.png)
 
