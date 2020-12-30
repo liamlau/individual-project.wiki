@@ -27,7 +27,6 @@
 
 
 ## Documentation
-- [Initial Ideas](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Initial-Ideas)
 - [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
