@@ -8,6 +8,7 @@
 
 
 ## Design
+- [User Personas](https://github.com/liamlau/individual-project/wiki/User-Personas)
 #### Initial Thoughts
 - [Development Ideas](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Development-Ideas)
 - [Broad Plan](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Broad-Plan)
