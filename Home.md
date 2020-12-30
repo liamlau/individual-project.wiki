@@ -11,6 +11,8 @@ Click on any of the links below to see all of the pages in that section.
 
 You can also navigate using the sidebar on the right.
 
+<hr>
+
 ### [General Information](https://github.com/liamlau/individual-project/wiki/General-Information-Pages)
 
 ### [Design](https://github.com/liamlau/individual-project/wiki/Design-Pages)
