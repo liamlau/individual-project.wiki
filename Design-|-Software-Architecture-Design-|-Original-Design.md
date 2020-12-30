@@ -2,6 +2,8 @@
 
 As we are using Angular, the app will be made of components and services.
 
-![individualProjectArchitecture](https://user-images.githubusercontent.com/3074923/103370797-a3ad7a00-4ac5-11eb-8915-9f6ba7021683.png)
+![individualProjectArchitecture](https://user-images.githubusercontent.com/3074923/103371054-67c6e480-4ac6-11eb-9037-dc6a4ac0e01d.png)
 
 _Note: ... denotes the component/service template can be duplicated for an arbitrary number of different algorithms_
+
+## Explanation
