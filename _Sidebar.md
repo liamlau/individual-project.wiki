@@ -27,8 +27,8 @@
 
 
 ## Documentation
-- [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
+- [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
 
 #### Code
