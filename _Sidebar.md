@@ -8,7 +8,7 @@
 
 
 ## Design
-- [User Personas](https://github.com/liamlau/individual-project/wiki/User-Personas)
+- [User Personas](https://github.com/liamlau/individual-project/wiki/Design-%7C-User-Personas)
 #### Initial Thoughts
 - [Development Ideas](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Development-Ideas)
 - [Broad Plan](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Broad-Plan)
@@ -51,6 +51,7 @@
 - [Similar Apps](https://github.com/liamlau/individual-project/wiki/Research-%7C-Similar-Apps)
 - [Stable Matching Algorithm](https://github.com/liamlau/individual-project/wiki/Research-%7C-Stable-Matching-Algorithm)
 - [Hospital-Residents Algorithm](https://github.com/liamlau/individual-project/wiki/Research-%7C-Hospital-Residents-Algorithm)
+- [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Research-%7C-Continuous-Integration)
 
 ## Meeting Notes
 - [Initial Meeting - 02/10/20](https://github.com/liamlau/individual-project/wiki/Initial-Meeting-(2-October-2020))
