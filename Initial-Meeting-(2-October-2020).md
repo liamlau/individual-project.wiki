@@ -25,3 +25,5 @@
 - There are apps from other students/sources I can look at for inspiration and help
   - https://www.nrmp.org/ (for hospital residents matching)
   - https://matwa.optimalmatching.com/ (for all matching algorithms)
+  - https://ivelinad.github.io/
+  - http://algorithm.wyzdq.top/match/egsHome
