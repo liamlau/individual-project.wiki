@@ -7,3 +7,7 @@ As we are using Angular, the app will be made of components and services.
 _Note: ... denotes the component/service template can be duplicated for an arbitrary number of different algorithms_
 
 ## Explanation
+
+Angular apps are composed of components and services. Components are any unique part of the screen, and services are essentially a class that fulfils a role.
+
+So in my architecture diagram, **index.html** is made up of **app.component.html**, which is then made up of **algorithm-page.component**, which is _then_ made up of **variable-display**, **playback-controls** and **code-display** (all components).
