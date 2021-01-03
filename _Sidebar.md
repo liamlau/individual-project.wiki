@@ -47,6 +47,7 @@
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Research-%7C-Continuous-Integration)
 
 ## Meeting Notes
+#### Semester 1
 - [Initial Meeting - 02/10/20](https://github.com/liamlau/individual-project/wiki/Initial-Meeting-(2-October-2020))
 - [Meeting 2 - 06/10/20](https://github.com/liamlau/individual-project/wiki/Meeting-2-(6-October-2020))
 - [Meeting 3 - 13/10/20](https://github.com/liamlau/individual-project/wiki/Meeting-3-(13-October-2020))
@@ -55,5 +56,8 @@
 - [Meeting 6 - 10/11/20](https://github.com/liamlau/individual-project/wiki/Meeting-6-(10-November-2020))
 - [Meeting 7 - 24/11/20](https://github.com/liamlau/individual-project/wiki/Meeting-7-(24-November-2020))
 - [Meeting 8 - 01/12/20](https://github.com/liamlau/individual-project/wiki/Meeting-8-(1-December-2020))
+
+#### Semester 2
+- [Meeting 9 - __/__/__](https://github.com/liamlau/individual-project/wiki)
 
 ***
