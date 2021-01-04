@@ -10,6 +10,7 @@
 - [User Personas](https://github.com/liamlau/individual-project/wiki/Design-%7C-User-Personas)
 - [Development Ideas](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Development-Ideas)
 - [Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Software-Architecture-Design)
+- [Hospital/Residents Problem](https://github.com/liamlau/individual-project/wiki/Design-%7C-Hospital-Residents-Problem)
 
 #### Initial UI Design
 - [Home Page](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-UI-Design-%7C-Home-Page)
