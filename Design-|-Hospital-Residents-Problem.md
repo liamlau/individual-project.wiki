@@ -8,8 +8,21 @@ Below is the approach I took to implement it into my application.
 In order to implement the algorithm, I first need to understand it. To do this, I will read the pages detailing how the algorithm functions, taking notes along the way, then do a worked example to ensure I understand.
 
 #### Algorithm Notes
-##### Page 37
-##### Page 38
+##### General Notes
+- Each member of one set (the hospitals) has one or more places to fill
+- Each hospital therefore seeks to be matched, under the appropriate stability criterion, with a number of residents not exceeding its number of available places
+- The total number of places **does not** necessarily equal the total number of residents
+- Any member of either set can declare one or more members of the other set as unacceptable
+
+##### Matching Criteria
+- A **mapping** is a (partial) mapping from the set of residents to the set of hospitals in which the number of residents mapped to a particular hospital does not exceed the number of places at that hospital
+- A matching is **unstable** if there is a resident *r* and hospital *h* such that **all** of the following hold:
+  - h is acceptable to r and r to h (both resident and hospital find each other acceptable)
+  - either r is unmatched, or r prefers h to his assigned hospital
+  - either h does not have all its places filled in the matching, or h prefers r to at least one of its assigned residents
+  - **In other words: a matching is unstable if:**
+    - for any hospital's acceptable residents, if they likewise find that hospital acceptable, then if that resident is either unmatched, prefers the current hospital to their assigned hospital, h still has places to fill, or this resident is a better fit than one of the hospital's current residents, **then the matching is unstable**
+
 
 #### Worked Example
 
