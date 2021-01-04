@@ -80,3 +80,6 @@ Using this as a base, I can deduce that the Hospital-Oriented version of the Hos
 To fix this, I may just have the base class implement matches as a list, so that in the case of basic, stable-marriage Gale-Shapley, only one element will be in this list, whereas for the hospital-oriented matching algorithm, more than one agent will be in this list.
 
 ##### Resident-Oriented Algorithm
+This algorithm uses the same idea of EGS, however it does things "backwards", resulting in a matching that favours residents, as opposed to favouring residents.
+
+The initial base class will be the same, and the algorithm will be implemented as specified by the pseudocode.
