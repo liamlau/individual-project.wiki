@@ -10,3 +10,5 @@ In order to implement the algorithm, I first need to understand it. To do this, 
 #### Algorithm Notes
 
 #### Worked Example
+
+## Possible Implementation Strategy
