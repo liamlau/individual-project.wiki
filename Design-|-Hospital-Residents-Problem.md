@@ -25,6 +25,22 @@ In order to implement the algorithm, I first need to understand it. To do this, 
     - for any hospital's acceptable residents, if they likewise find that hospital acceptable, then if that resident is either unmatched, prefers the current hospital to their assigned hospital, h still has places to fill, or this resident is a better fit than one of the hospital's current residents, **then the matching is unstable**
 
 ##### Hospital-Oriented Algorithm
+```
+// initialisation
+assign each resident to be free;
+assign each hospital to be totally unsubscribed;
+
+while (some hospital h is undersubscribed) and (h's list contains a resident r not provisionally assigned to h) {
+    r := first such resident on h's list;
+    if r is already assigned, say to h' {
+        break the provisional assignment of r to h'
+    }
+    provisionally assign r to h;
+    for each successor h' of h on r's list {
+        remove h' and r from each other's lists
+    }
+}
+```
 
 ##### Resident-Oriented Algorithm
 
