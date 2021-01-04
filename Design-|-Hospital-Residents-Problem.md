@@ -5,8 +5,6 @@ Below is the approach I took to implement it into my application.
 <hr>
 
 ## Learning
-In order to implement the algorithm, I first need to understand it. To do this, I will read the pages detailing how the algorithm functions, taking notes along the way, then do a worked example to ensure I understand.
-
 #### Algorithm Notes
 ##### General Notes
 - Each member of one set (the hospitals) has one or more places to fill
@@ -43,7 +41,25 @@ while (some hospital h is undersubscribed) and (h's list contains a resident r n
 ```
 
 ##### Resident-Oriented Algorithm
+```
+// initialisation (same as hospital-oriented)
+assign each resident to be free;
+assign each hospital to be totally unsubscribed;
 
-#### Worked Example
+while (some resident r is free) and (r has a nonempty list) {
+    h := first hospital on r's list    // r "proposes" to h
+    if h is full subscribed {
+        r' := worst resident provisionally assigned to h
+        assign r' to be free
+    }
+    provisionally assign r to h;
+    if h is then fully subscribed (after assigning r to h) {
+        s := worst resident provisionally assigned to h;
+        for each successor s' of s on h's list {
+            remove s' and h from each other's lists
+        }
+    }
+}
+```
 
 ## Implementation Strategy
