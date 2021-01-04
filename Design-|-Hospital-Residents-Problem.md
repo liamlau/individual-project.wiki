@@ -63,3 +63,18 @@ while (some resident r is free) and (r has a nonempty list) {
 ```
 
 ## Implementation Strategy
+##### Hospital-Oriented Algorithm
+This is an example of the Extended Gale-Shapley matching algorithm, or EGS:
+```
+set each person to be free
+while some man m is free do
+    w = first woman on m's list
+    if w is engaged to m' then
+        set m' to be free
+    assign m and w to be engaged
+    for each successor m'' of m on w's list do
+        delete m'' from w's preference list and w from m''s preference list
+```
+
+
+##### Resident-Oriented Algorithm
