@@ -13,6 +13,7 @@ In order to implement the algorithm, I first need to understand it. To do this, 
 - Each hospital therefore seeks to be matched, under the appropriate stability criterion, with a number of residents not exceeding its number of available places
 - The total number of places **does not** necessarily equal the total number of residents
 - Any member of either set can declare one or more members of the other set as unacceptable
+- There are two versions of the algorithm: a **hospital-oriented algorithm** and a **residents-oriented algorithm**
 
 ##### Matching Criteria
 - A **mapping** is a (partial) mapping from the set of residents to the set of hospitals in which the number of residents mapped to a particular hospital does not exceed the number of places at that hospital
