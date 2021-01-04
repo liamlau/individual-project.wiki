@@ -8,6 +8,8 @@ Below is the approach I took to implement it into my application.
 In order to implement the algorithm, I first need to understand it. To do this, I will read the pages detailing how the algorithm functions, taking notes along the way, then do a worked example to ensure I understand.
 
 #### Algorithm Notes
+##### Page 37
+##### Page 38
 
 #### Worked Example
 
