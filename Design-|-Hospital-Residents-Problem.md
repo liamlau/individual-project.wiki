@@ -11,4 +11,4 @@ In order to implement the algorithm, I first need to understand it. To do this, 
 
 #### Worked Example
 
-## Possible Implementation Strategy
+## Implementation Strategy
