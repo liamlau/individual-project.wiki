@@ -75,6 +75,8 @@ while some man m is free do
     for each successor m'' of m on w's list do
         delete m'' from w's preference list and w from m''s preference list
 ```
+Using this as a base, I can deduce that the Hospital-Oriented version of the Hospital/Residents Algorithm will use the same initial base class as the normal Gale-Shapley algorithm, with the added point of matches being **many-to-one** as opposed to **one-to-one**.
 
+To fix this, I may just have the base class implement matches as a list, so that in the case of basic, stable-marriage Gale-Shapley, only one element will be in this list, whereas for the hospital-oriented matching algorithm, more than one agent will be in this list.
 
 ##### Resident-Oriented Algorithm
