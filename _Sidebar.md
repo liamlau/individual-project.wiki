@@ -60,7 +60,7 @@
 - [Meeting 8 - 01/12/20](https://github.com/liamlau/individual-project/wiki/Meeting-8-(1-December-2020))
 
 #### Semester 2
-- [Meeting 9 - xx/xx/xx](https://github.com/liamlau/individual-project/wiki)
+- [Meeting 9 - 14/01/21](https://github.com/liamlau/individual-project/wiki/Meeting-9-(14-January-2021))
 - [Meeting 10 - xx/xx/xx](https://github.com/liamlau/individual-project/wiki)
 - [Meeting 11 - xx/xx/xx](https://github.com/liamlau/individual-project/wiki)
 - [Meeting 12 - xx/xx/xx](https://github.com/liamlau/individual-project/wiki)
