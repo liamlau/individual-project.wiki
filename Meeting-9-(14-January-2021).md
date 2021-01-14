@@ -28,7 +28,7 @@
 - Alternative plan:
 
 ##### Week 1-4: Finished Application
-- New UI
+- New UI (+ mobile responsiveness)
 - Animation
 - Algorithms fully implemented alongside animation
 - Additional testing (on top of regression testing I have right now)
