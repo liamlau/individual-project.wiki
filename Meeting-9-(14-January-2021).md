@@ -56,9 +56,22 @@
 
 ## Sofiat's Thoughts
 #### 1. 
+- Really understanding of my situation
+- Just put first semester behind us and move forward
 
 #### 2. 
+- Really pleased with the amount of work I was able to do
+- In particular, the wireframes, she's happy and impressed with everything coming together
+- Asking about HR, as I haven't shown anything for that, but it has been programmed, just needs some wireframes to show how exactly that'll work
+- Impressed with animation plan
+- Happy with designs
+- At the end, would be nice to show all of the things that happened (alongside preferences) so users can follow what happened in the algorithm
 
 #### 3. 
+- She was going to bring this up
+- It's good to have the dissertation marking scheme in mind as it's what we'll be marked on
 
 #### 4. 
+- She thinks the new plan is good
+- She made sure to stress **don't only start working on the dissertation at week 7, do a couple hours a week at least before then**
+- She has tons of people she can send the app off to if I need more people for evaluation :D
