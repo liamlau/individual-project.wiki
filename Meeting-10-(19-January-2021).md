@@ -12,3 +12,9 @@
 #### 1.
 
 #### 2.
+- Do resident oriented version
+- Normal is residents on left, hospitals on right 
+- Experiment with darker colours for current matches
+- Colourblind
+- Have message display in same place every time so don't have to worry about placement
+- Maybe send link for figma design in dissertation to show it all
