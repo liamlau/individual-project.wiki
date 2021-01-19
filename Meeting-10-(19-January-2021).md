@@ -10,6 +10,8 @@
 
 ## Sofiat's Thoughts
 #### 1.
+- Great!
+- Some time to take foot off pedal
 
 #### 2.
 - Do resident oriented version
