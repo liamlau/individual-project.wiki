@@ -1,0 +1,14 @@
+## Meeting Plan
+#### Reading Week!
+- New deadline 2nd of April
+- Gives me a bit more breathing room
+- I'll probably spend it on dissertation, but it's nice to have extra time
+
+#### Work Done Since Thursday
+- More design
+- Want to make sure I get everything right and it fits the marking scheme before I jump in
+
+## Sofiat's Thoughts
+#### 1.
+
+#### 2.
