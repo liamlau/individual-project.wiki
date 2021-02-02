@@ -37,4 +37,4 @@ Things specific to algorithm page:
 **On the whole: it's a lot of work to do, but I'm confident I'll be able to get it done if I work at the pace I have in the past week.**
 
 ## Sofiat's Thoughts
-- 
+- remember to include residents (r / h)
