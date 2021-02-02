@@ -14,7 +14,7 @@
 - Still lots I'd like to change after playing around with it from the wireframes, but top priority is getting this functionality finished
 
 
-#### Still To Do
+## Still To Do
 Things specific to algorithm page:
 - Finish hr (put in lines, link everything up, write the description messages for it) + any bug fixing
 - Add capacity of hospitals (should be relatively straightforward, a bit more complicated than just adding a line of code due to the system though)
@@ -35,5 +35,5 @@ Things specific to algorithm page:
 
 **On the whole: it's a lot of work to do, but I'm confident I'll be able to get it done if I work at the pace I have in the past week.**
 
-#### Sofiat's Thoughts
+## Sofiat's Thoughts
 - 
