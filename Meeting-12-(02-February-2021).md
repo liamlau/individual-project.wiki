@@ -23,6 +23,7 @@ Things specific to algorithm page:
 - Put in the execution trace
 - Clean everything up! It looks messy, I think.
   - Especially the code
+- Responsiveness (still got this in my mind, shouldn't need to add much to make it relatively responsive)
 - I'd like to experiment with different colour designs, the green with the white background blends in a bit
 
 <br>
