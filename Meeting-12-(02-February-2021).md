@@ -38,3 +38,4 @@ Things specific to algorithm page:
 
 ## Sofiat's Thoughts
 - remember to include residents (r / h)
+- check output against someone else's implementation
