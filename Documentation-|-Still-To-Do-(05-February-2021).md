@@ -11,6 +11,9 @@ I am wanting to have the app completely finished ~2 weeks from now (20/02/21). F
 
 #### Algorithm Page
 - Implement EGS Stable Marriage
+- Option to change preferences/number of agents on the fly
+- Tutorial/Explanation Page
+- Hover over a line to highlight it? (this is a pain with canvas, so will probably not get this done)
 
 <hr>
 
@@ -34,7 +37,7 @@ I am wanting to have the app completely finished ~2 weeks from now (20/02/21). F
 <hr>
 
 ## Bug Fixing
-
+- Be able to go from home page to algorithm page without it breaking (intentional to make debugging quicker)
 
 <hr>
 
