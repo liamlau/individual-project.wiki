@@ -12,6 +12,7 @@
 - [Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Software-Architecture-Design)
 - [Hospital/Residents Problem](https://github.com/liamlau/individual-project/wiki/Design-%7C-Hospital-Residents-Problem)
 - [Visualisation](https://github.com/liamlau/individual-project/wiki/Design-%7C-Visualisation)
+- [Still To Do (as of 05/02/2021)](https://github.com/liamlau/individual-project/wiki/Design-%7C-Still-To-Do-(05/02/2021))
 
 #### Initial UI Design
 - [Home Page](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-UI-Design-%7C-Home-Page)
