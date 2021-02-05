@@ -12,7 +12,6 @@
 - [Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Software-Architecture-Design)
 - [Hospital/Residents Problem](https://github.com/liamlau/individual-project/wiki/Design-%7C-Hospital-Residents-Problem)
 - [Visualisation](https://github.com/liamlau/individual-project/wiki/Design-%7C-Visualisation)
-- [Still To Do (as of 05/02/2021)](https://github.com/liamlau/individual-project/wiki/Design-%7C-Still-To-Do-(05/02/2021))
 
 #### Initial UI Design
 - [Home Page](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-UI-Design-%7C-Home-Page)
@@ -26,6 +25,7 @@
 - [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
 - [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
+- [Still To Do (as of 05/02/2021)](https://github.com/liamlau/individual-project/wiki/Design-%7C-Still-To-Do-(05/02/2021))
 
 #### Code
 - [.github/workflows](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-.github-workflows)
