@@ -1,4 +1,10 @@
-I am wanting to have the app completely finished ~2 weeks from now (20/02/21). In order to do that, I'll need to do all of the tasks below (each section sorted in priority highest --> lowest):
+I am wanting to have the app completely finished ~2 weeks from now (20/02/21). For the app to be considered finished, I'll need to do all of the tasks below:
+
+<hr>
+
+**(each section sorted in priority highest --> lowest)**
+
+<hr>
 
 ## Features
 
