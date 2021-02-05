@@ -8,14 +8,37 @@ I am wanting to have the app completely finished ~2 weeks from now (20/02/21). F
 
 ## Features
 
+<hr>
+
 ## UI
 
+
+<hr>
+
 ## Responsiveness
+#### Home Page
+#### Algorithm Page
+#### Canvas
+#### Mobile View
+
+<hr>
 
 ## Refactoring
 
+
+<hr>
+
 ## Bug Fixing
+
+
+<hr>
 
 ## Testing
 
+
+<hr>
+
 ## Documentation
+
+
+<hr>
