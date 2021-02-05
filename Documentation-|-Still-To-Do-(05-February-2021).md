@@ -7,11 +7,16 @@ I am wanting to have the app completely finished ~2 weeks from now (20/02/21). F
 <hr>
 
 ## Features
+#### Home Page
+
+#### Algorithm Page
+- Implement EGS Stable Marriage
 
 <hr>
 
 ## UI
-
+#### Home Page
+#### Algorithm Page
 
 <hr>
 
