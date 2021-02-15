@@ -26,4 +26,10 @@ This wiki page documents the process of adding a new algorithm to the app.
 
 ### 7. Open algorithm-retrieval.service.ts and add a new JSON object to `mapOfAvailableAlgorithms`
 - There is a commented out template of a element in this data structure on line 8
-- Once you've done that (using the [Algorithm Retrieval Service Guide]()) you need to put the HTML in for the algorithm to show up on the Home Page
+- You can use the [Algorithm Retrieval Service Guide]() for help and details on how to do this properly (and what everything does)
+
+### 8. Add an entry to `pluralMap` in algorithm-retrieval.service.ts
+- This is so the program knows what the plural for your agent name is (man --> men, resident --> residents)
+- This could be reworked to use the Pluralize library, however the easy, lightweight version is just to trust the developer to put the plural in
+- So, I would add ["Man", "Men"] and ["Woman", "Women"] to pluralMap if it wasn't there already
+- Once you've done that you need to put the HTML in for the algorithm to show up on the Home Page
