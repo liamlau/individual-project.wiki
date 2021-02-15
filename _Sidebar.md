@@ -25,6 +25,7 @@
 - [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
 - [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
+- [How to Add a New Algorithm](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm)
 - [Still To Do (as of 05/02/2021)](https://github.com/liamlau/individual-project/wiki/Design-%7C-Still-To-Do-(05/02/2021))
 
 #### Code
