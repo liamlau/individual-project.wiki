@@ -17,4 +17,13 @@ This wiki page documents the process of adding a new algorithm to the app.
   - service (if you have no background in Angular, you can think of a service as a class that passes information/data to other classes)
 
 ### 5. Go into <name of your service>.service.ts and make it `extends MatchingAlgorithm`
-- So, I would 
+- So, I would add `extends MatchingAlgorithm` to the class signature (on line 6 by default)
+- Doing so will require you to implement match(), an abstract class that should result in a stable matching and all of the side effects for the playback to run
+- You will have to either call super() in the constructor, or remove it
+
+### 6. Implement your matching algorithm in match()
+- There are quite a number of side effects to consider, however I go through all of it in the [Algorithm Implementation Guide]()
+
+### 7. Open algorithm-retrieval.service.ts and add a new JSON object to `mapOfAvailableAlgorithms`
+- There is a commented out template of a element in this data structure on line 8
+- Once you've done that (using the [Algorithm Retrieval Service Guide]()) you need to put the HTML in for the algorithm to show up on the Home Page
