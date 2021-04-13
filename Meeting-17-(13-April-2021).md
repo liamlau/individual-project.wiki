@@ -15,4 +15,7 @@
 #### Video/Presentation
 - 10 minutes
 
+#### Things to ask Sofiat:
+- Ethics checklist copy for appendix
+
 ## Sofiat's Thoughts
