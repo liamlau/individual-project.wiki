@@ -13,3 +13,6 @@ This application is made up of two main sections: the main page and algorithm pa
 Pages are displayed on the left, with services on the right.  The components that make up with Home and Algorithm pages are shown inside the corresponding boxes. Blue arrows denote page navigations, whereas black arrows denote service dependency injection.
 
 If you want to know what any of the components do, go to their respective documentation page on the wiki and there will be a short description!
+
+## Adding Algorithms
+To add algorithms, you'll need to create a new service that implements MatchingAlgorithm. The process is outlined in [How to Implement a New Algorithm](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm).
