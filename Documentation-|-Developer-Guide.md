@@ -3,7 +3,7 @@ To start as a developer, make sure you've installed Angular and can run the app 
 ## Getting Started
 If you're not sure how to use Angular, I'd really recommend the tutorial on the [Angular website](https://angular.io/tutorial)! It should teach you all about components, services, dependency injection and how to tie it all together in a cool application!
 
-Once you've done that, you should be able to understand everything in this application!
+Once you've done that, you should be able to understand all the code in this application!
 
 ## Application Structure
 This application is made up of two main sections: the main page and algorithm page. You can see this structure with this diagram:
