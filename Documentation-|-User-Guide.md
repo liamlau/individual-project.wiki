@@ -17,3 +17,5 @@ There are two main sections to the application, the home page, and the algorithm
 ![image](https://user-images.githubusercontent.com/3074923/115219218-33237b00-a0ff-11eb-91d2-707343f4643b.png)
 
 ## Algorithm Page
+![Frame 6](https://user-images.githubusercontent.com/3074923/115220011-fa37d600-a0ff-11eb-87f2-32f31e98e20e.png)
+![Frame 7](https://user-images.githubusercontent.com/3074923/115220059-091e8880-a100-11eb-8ca2-5e7dd9daed68.png)
