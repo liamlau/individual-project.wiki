@@ -19,3 +19,29 @@ There are two main sections to the application, the home page, and the algorithm
 ## Algorithm Page
 ![Frame 6](https://user-images.githubusercontent.com/3074923/115220011-fa37d600-a0ff-11eb-87f2-32f31e98e20e.png)
 ![Frame 7](https://user-images.githubusercontent.com/3074923/115220059-091e8880-a100-11eb-8ca2-5e7dd9daed68.png)
+
+### A - Step-by-step Explanation
+
+### B - Free Agents
+
+### C - Pseudocode
+
+### D - Execution Log
+
+### E - Preference List
+
+### F - Match between Agents
+
+### G - Agent
+
+### H - Playback Controls
+
+### I - Generate New Random Preferences
+
+### J - Edit Preferences
+
+### K - Only Show Relevant Preferences
+
+### L - Animation Guide
+
+### M - Tutorial
