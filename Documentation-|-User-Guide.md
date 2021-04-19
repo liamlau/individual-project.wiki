@@ -39,23 +39,38 @@ This will tell you what agents on the left hand side still don't have a match. I
 Here, you can see which line is currently being executed at the algorithm step you're on. Play or scrub through the animation and watch the highlight change to different lines!
 
 ### D - Execution Log
-- This is a log of the step-by-step explanation up to the step you're currently on. It's the exact same, but just lets you see all of the explanations that have been shown to your already.
+This is a log of the step-by-step explanation up to the step you're currently on. It's the exact same, but just lets you see all of the explanations that have been shown to your already.
 
 ### E - Preference List
 These are the preferences of each agent: so, how much they prefer a member of the other group. The leftmost agents on the preference list are the most preferred, whereas the rightmost are the ones that agent doesn't like very much! This changes according to which matches are still available, currently happening, or have already happened! Play the algorithm fast and watch the preferences change!
 
 ### F - Match between Agents
+These lines tell you there's either a match between these two agents (green line) or if the line is red, that the agent on the left is considering proposing to the agent on the right!
 
 ### G - Agent
+An agent is just a member of the matching group, so for men and women, each man or woman is an agent. As part of this animation, we're representing them as circles so you can easily see what's going on.
 
 ### H - Playback Controls
+With the playback controls you can:
+- Go to the start
+- Step backwards one step
+- Play the animation
+- Go forwards one step
+- Go to the end
+- Scrub using the step slider
+- Change the speed of execution using the speed slider
 
 ### I - Generate New Random Preferences
+This button does what it says on the tin! It'll change out all of the preferences you currently have for new ones.
 
 ### J - Edit Preferences
+Using this, you can change the preferences you see on screen to whatever you want (within matching algorithm rules!) You could use this to better understand certain concepts!
 
 ### K - Only Show Relevant Preferences
+This will hide all preferences that aren't the ones currently being processed. Try playing the animation and then toggling this button to see how it works!
 
 ### L - Animation Guide
+This will just show what the different colours, lines and highlights mean in graphical form.
 
 ### M - Tutorial
+Clicking this will start a short tutorial on the different sections of the app! To close the tutorial, just click the "x" and to continue with the tutorial, click on the ">" that's where the "?" tutorial button was!
