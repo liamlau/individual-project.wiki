@@ -1,1 +1,1 @@
-user guide
+This is the user guide for the algmatch web application! Here you can find information on all of the different facets of the app and what they do.
