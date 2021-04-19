@@ -1,1 +1,19 @@
 This is the user guide for the algmatch web application! Here you can find information on all of the different facets of the app and what they do.
+
+There are two main sections to the application, the home page, and the algorithm page!
+
+## Home Page
+
+### Home Content
+![image](https://user-images.githubusercontent.com/3074923/115219054-0e2f0800-a0ff-11eb-9cca-ca241a727a4e.png)
+
+### About Content
+![image](https://user-images.githubusercontent.com/3074923/115219151-21da6e80-a0ff-11eb-816d-eccb1c84db06.png)
+
+### Algorithms Content
+![image](https://user-images.githubusercontent.com/3074923/115219187-2acb4000-a0ff-11eb-960e-1b82174c58d0.png)
+
+### Feedback Content
+![image](https://user-images.githubusercontent.com/3074923/115219218-33237b00-a0ff-11eb-91d2-707343f4643b.png)
+
+## Algorithm Page
