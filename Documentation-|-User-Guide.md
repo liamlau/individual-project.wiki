@@ -3,6 +3,7 @@ This is the user guide for the algmatch web application! Here you can find infor
 There are two main sections to the application, the home page, and the algorithm page!
 
 ## Home Page
+The splash page for the application. Here you can find general information about what this is!
 
 ### Home Content
 ![image](https://user-images.githubusercontent.com/3074923/115219054-0e2f0800-a0ff-11eb-9cca-ca241a727a4e.png)
@@ -10,7 +11,13 @@ There are two main sections to the application, the home page, and the algorithm
 ### About Content
 ![image](https://user-images.githubusercontent.com/3074923/115219151-21da6e80-a0ff-11eb-816d-eccb1c84db06.png)
 
-### Algorithms Content
+### Algorithm Content
+Here you can pick a problem to see an animation for! Currently, there are 3 implemented problems, however more might be implemented in the future! Here are the current options:
+- Stable Marriage Problem (Gale-Shapley)
+- Stable Marriage Problem (Extended Gale-Shapley)
+- Hospitals/Residents Problem (Extended Gale-Shapley)
+
+If you're unsure what to pick, go for the Gale-Shapley version of the Stable Marriage Problem with 5 men and women! From there, head down to the "Algorithm Page" section of the user guide to see everything you can do in the algorithm page.
 ![image](https://user-images.githubusercontent.com/3074923/115219187-2acb4000-a0ff-11eb-960e-1b82174c58d0.png)
 
 ### Feedback Content
