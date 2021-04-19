@@ -1,1 +1,1 @@
-developer guide
+To start as a developer, make sure you've installed Angular and can run the app by following the [Installation Instructions](https://github.com/liamlau/individual-project/wiki/Installation-Information).
