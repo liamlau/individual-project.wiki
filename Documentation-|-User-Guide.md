@@ -24,18 +24,25 @@ If you're unsure what to pick, go for the Gale-Shapley version of the Stable Mar
 ![image](https://user-images.githubusercontent.com/3074923/115219218-33237b00-a0ff-11eb-91d2-707343f4643b.png)
 
 ## Algorithm Page
+Here are screenshots of the algorithm page. They're labelled so if there's anything you're not sure about, have a look at the corresponding heading here!
+
 ![Frame 6](https://user-images.githubusercontent.com/3074923/115220011-fa37d600-a0ff-11eb-87f2-32f31e98e20e.png)
 ![Frame 7](https://user-images.githubusercontent.com/3074923/115220059-091e8880-a100-11eb-8ca2-5e7dd9daed68.png)
 
 ### A - Step-by-step Explanation
+This tells you what's going on step by step. It'll change as you play and step through the algorithm, even telling you the values of variables inside the algorithm. Try slowly stepping through the algorithm and seeing it change accordingly!
 
 ### B - Free Agents
+This will tell you what agents on the left hand side still don't have a match. It's just a textual representation of looking at each of the agents on the left and seeing which ones don't have lines coming from them.
 
 ### C - Pseudocode
+Here, you can see which line is currently being executed at the algorithm step you're on. Play or scrub through the animation and watch the highlight change to different lines!
 
 ### D - Execution Log
+- This is a log of the step-by-step explanation up to the step you're currently on. It's the exact same, but just lets you see all of the explanations that have been shown to your already.
 
 ### E - Preference List
+These are the preferences of each agent: so, how much they prefer a member of the other group. The leftmost agents on the preference list are the most preferred, whereas the rightmost are the ones that agent doesn't like very much! This changes according to which matches are still available, currently happening, or have already happened! Play the algorithm fast and watch the preferences change!
 
 ### F - Match between Agents
 
