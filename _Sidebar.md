@@ -34,11 +34,11 @@
 
 #### Important Concepts
 - [Algorithm Implementation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation)
+- [Commands Array](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Commands)
 - [Algorithm Retrieval Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval)
 - [Execution Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service)
 - [Playback Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
 - [Canvas Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
-- [Commands Array](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Commands)
 
 #### Code
 - [.github/workflows](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-.github-workflows)
