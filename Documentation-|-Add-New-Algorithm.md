@@ -35,4 +35,5 @@ This wiki page documents the process of adding a new algorithm to the app.
 - So, I would add ["Man", "Men"] and ["Woman", "Women"] to pluralMap if it wasn't there already
 - Once you've done that you need to put the HTML in for the algorithm to show up on the Home Page
 
-## 9. 
+## 9. Done!
+- Your algorithm should work now if it returns and logs the appropriate information for the canvas!
