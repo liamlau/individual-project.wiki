@@ -1,0 +1,1 @@
+This page goes through every attribute and method of the MatchingAlgorithm class.
