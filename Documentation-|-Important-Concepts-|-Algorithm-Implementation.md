@@ -70,3 +70,29 @@ match(...) {
     ...
 }
 ```
+
+So, effectively the `update` function takes a **snapshot** of the algorithm at that time, allowing us to "replay" it with the Playback and Canvas services.
+
+## High-Level Overview
+To understand this concept further, let's go through a high-level breakdown of the Gale-Shapley algorithm.
+
+Here, AlgorithmData is defined in `MatchingAlgorithm` to be:
+```
+algorithmData: AlgorithmData = {
+    commands: new Array(),
+    descriptions: new Array()
+}
+```
+Where `descriptions` will just be an empty array until populated in `ExecutionService`.
+
+Matching algorithm:
+```
+match(): AlgorithmData {
+    this.update(1);
+
+    while (should still match) {
+        this.currentlySelectedAgents = [];    // this clears the agents that are currently highlighted in green
+        this.relevantPreferences = [];    // this clears the agents that are shown when "Only Show Relevant Preferences" is toggled
+    }
+}
+```
