@@ -76,3 +76,14 @@ code: [
     "\tw = next most preferred woman on m's list;"
 ]
 ```
+This is then rendered with the Angular template code:
+```
+<div *ngFor="let line of this.algService.currentAlgorithm.code; let i = index" id="line{{i+1}}">
+    <li>
+        {{ line }}
+    </li>
+</div>
+```
+resulting in the end result of:
+
+<img src="https://user-images.githubusercontent.com/3074923/115437290-e8d7f200-a203-11eb-9e06-eba48d20844c.png" width=600>
