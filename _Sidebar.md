@@ -32,6 +32,10 @@
 - [How to Add a New Algorithm](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm)
 - [Still To Do (as of 05/02/2021)](https://github.com/liamlau/individual-project/wiki/Design-%7C-Still-To-Do-(05/02/2021))
 
+#### Important Concepts
+- [Algorithm Implementation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation)
+- [Algorithm Retrieval](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval)
+
 #### Code
 - [.github/workflows](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-.github-workflows)
 - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-algorithms)
