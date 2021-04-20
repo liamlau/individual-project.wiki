@@ -29,4 +29,4 @@ To see all of the features of the app, have a look at the [User Guide](https://g
 To add problems, you'll need to create a new service that implements MatchingAlgorithm. The process is outlined in [How to Implement a New Problem](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm).
 
 #### Continuous Integration
-Explains how the CI system was set up for this project.
+Explains how the CI system was set up for this project. Linked [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration).
