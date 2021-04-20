@@ -29,3 +29,9 @@ Below are my different ideas for displaying this information to a user:
   - **Colour each other in each other's preference list green**
 
 For Hospitals/Residents, the capacity of each hospital needs to be shown too, so this can be shown in brackets (3) and change to green when the hospital has full capacity (black otherwise).
+
+The other important information to show can just be static around the page.
+
+An example of this (from wireframe) can be seen below).
+
+![image](https://user-images.githubusercontent.com/3074923/115429541-69462500-a1fb-11eb-811e-88b1a69e13fd.png)
