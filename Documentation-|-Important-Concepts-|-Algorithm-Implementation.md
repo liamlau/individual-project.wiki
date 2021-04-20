@@ -12,32 +12,33 @@ For an animation to be displayed to the user:
 Let's go into more detail about what make up a `Step` of the animation below.
 
 ### Step
-#### lineNumber
+#### `lineNumber`
 An integer denoting the current line of pseudocode this command points to. This is used for highlighting lines of pseudocode as well as step-by-step explanations.
 
-#### freeAgents
+#### `freeAgents`
 A string array storing the proposing agents without a match. This is shown to the user as part of the sidebar in the algorithm page.
 
-#### stepVariables
+#### `stepVariables`
 A map used to link placeholders defined by a developer to variables.
 
-#### group1CurrentPreferences
+#### `group1CurrentPreferences`
 A <String, Array<String>> map of either group 1 or group 2's preference lists. These preferences are stored in the form:
 ```
 1: [A, B, C, D, E], 2: [B, C, D, A, E], ...
 ```
 
-#### group2CurrentPreferences
+#### `group2CurrentPreferences`
 The same as group1CurrentPreferences, but for group2!
 
 The CanvasService utilises these mappings to draw preferences.
 
-#### currentlySelectedAgents
+#### `currentlySelectedAgents`
 An array of all agents currently being processed at that particular time step of execution. For the Hospitals/Residents Problem, pushing 5 to currentlySelectedAgents will cause the CanvasService to draw a green border around resident5 - denoting this resident is currently selected as part of the algorithm.
 
-#### currentLines An array of Array<string> of all lines to be drawn between agents at this time step. Lines are of the form: [LHS agent, RHS agent, colour of line]. So, when a green line is to be drawn between man3 and womanA, [3, A, "green"] would be added to currentLines.
+#### `currentLines`
+An array of Array<string> of all lines to be drawn between agents at this time step. Lines are of the form: [LHS agent, RHS agent, colour of line]. So, when a green line is to be drawn between man3 and womanA, [3, A, "green"] would be added to currentLines.
 
-#### algorithmSpecificData
+#### `algorithmSpecificData`
 This is an object designed to pass information to the canvas for matching algorithms with ``extra'' information, such as each hospital's capacity for the Hospitals/Residents algorithm. In this case, the capacities for each hospital are stored in a map:
 
 ```
@@ -50,11 +51,5 @@ The same highlighting technique is used here to denote a hospital has admitted i
   {A: {#53D26F3}, B: 3, C: 2, D: 2, E: 2}
 ```
 
-#### relevantPreferences
+#### `relevantPreferences`
 This is an array that tells the CanvasService for which agents to draw their preferences for. This system works in a similar fashion to currentlySelectedAgent. Pushing 5 to the relevantPreferences array in the Hospitals/Residents Problem will cause resident5's preference to show even if the ``Only Show Relevant Preferences'' button is toggled.
-
-\subsubsection{currentlySelectedAgents} An array of all agents currently being processed at that particular time step of execution. For the Hospitals/Residents Problem, pushing ``\lstinline{5}'' to \lstinline{currentlySelectedAgents} will cause the \lstinline{CanvasService} to draw a green border around \lstinline{resident5} - denoting this resident is currently selected as part of the algorithm.
-
-\subsubsection{currentLines} An array of Array<string> of all lines to be drawn between agents at this time step. Lines are of the form: \lstinline{[LHS agent, RHS agent, colour of line]}. So, when a green line is to be drawn between man3 and womanA, \lstinline{[3, A, "green"]} would be added to currentLines. Section \ref{drawMatches} details the process to draw these lines.
-
-\subsubsection{algorithmSpecificData} This is an object designed to pass information to the canvas for matching algorithms with ``extra'' information, such as each hospital's capacity for the Hospitals/Residents algorithm. In this case, the capacities for each hospital are stored in a map:
