@@ -40,6 +40,8 @@
 - [Playback Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
 - [Canvas Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
 
+#### Matching Algorithm Implementations
+
 #### Code
 - [.github/workflows](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-.github-workflows)
 - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-algorithms)
