@@ -22,4 +22,13 @@ This is a `Array<string>` (array of strings) for keeping a note of the two group
 This is a `boolean` used as a flag in `edit-preferences-dialog.component.ts` denoting if it's okay for the number of agents to be different. For example, for the Stable Marriage Problem (GS) it's **not** okay for the men and women to be of different size (in this implementation), so `equalGroups` is what `edit preferences` uses to make sure it uses the correct code.
 
 ### `service`
-This is the link to the service that executes the algorithm linking to a problem. In the constructor for the `AlgorithmRetrieval` service, we have to use dependency injection to inject the services for all of the implemented algorithms.
+This is the link to the service that executes the algorithm linking to a problem. In the constructor for the `AlgorithmRetrieval` service, we have to use dependency injection to inject the services for all of the implemented algorithms. This injection (for the currently implemented services) is shown below.
+<br><br>
+![image](https://user-images.githubusercontent.com/3074923/115434418-92b57f80-a200-11eb-8927-c4f1bd87da34.png)
+<br><br>
+You'll also need to import the service at the top of the file.
+<br><br>
+![image](https://user-images.githubusercontent.com/3074923/115434807-06578c80-a201-11eb-8511-0761501e9998.png)
+<br><br>
+
+By doing this, we are linking this problem to an algorithm implementation, and using the `ExecutionService`, explained [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service), we can execute an algorithm and get an animation object (`commands array`).
