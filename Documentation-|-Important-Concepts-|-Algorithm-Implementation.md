@@ -2,7 +2,7 @@ This page will walk you through algorithm implementation and all of the things y
 
 To start, this [page](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm.ts) goes through the MatchingAlgorithm abstract class in full detail. Read it if you want more context about what things do, but this page will give you a high-level overview.
 
-### Process
+## Process
 For an animation to be displayed to the user:
 - `PlaybackService` asks `ExecutionService` for all of the "frames" required to render an animation
 - `ExecutionService` doesn't immediately have this, so it goes to the `AlgorithmRetrievalService` for the reference to the algorithm service to execute
@@ -11,7 +11,7 @@ For an animation to be displayed to the user:
 
 Let's go into more detail about what make up a `Step` of the animation below.
 
-### Step
+## Step
 #### `lineNumber`
 An integer denoting the current line of pseudocode this command points to. This is used for highlighting lines of pseudocode as well as step-by-step explanations.
 
@@ -53,3 +53,20 @@ The same highlighting technique is used here to denote a hospital has admitted i
 
 #### `relevantPreferences`
 This is an array that tells the CanvasService for which agents to draw their preferences for. This system works in a similar fashion to currentlySelectedAgent. Pushing 5 to the relevantPreferences array in the Hospitals/Residents Problem will cause resident5's preference to show even if the ``Only Show Relevant Preferences'' button is toggled.
+
+## Logging
+So now we know how playback works in a system, with an array of `Steps`; but how do we get that array of steps?
+
+To do this, we have to think about what we want to log. We want to update the animation at each new pseudocode line, so this was done in the implementation of algorithms. The `update` function from `MatchingAlgorithm`, as explained in the [appropriate page](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts), creates a new `Step` object with all of the relevant information at that time step and appends it to the `commands` array to be returned to the Execution (for description generation), and then `PlaybackService`.
+
+As we log information between pseudocode lines, it should look something like this:
+
+```
+match(...) {
+    <logic for line 1 of pseudocode>
+    this.update(1);
+    <logic for line 2 of pseudocode>
+    this.update(2);
+    ...
+}
+```
