@@ -30,5 +30,23 @@ You'll also need to import the service at the top of the file.
 <br><br>
 ![image](https://user-images.githubusercontent.com/3074923/115434807-06578c80-a201-11eb-8511-0761501e9998.png)
 <br><br>
+By doing this, we are linking this problem to an algorithm implementation, and using the `ExecutionService`, explained [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service), we can execute an algorithm and get an animation object (`commands array`) to be used in the `PlaybackService`, explained [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service).
 
-By doing this, we are linking this problem to an algorithm implementation, and using the `ExecutionService`, explained [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service), we can execute an algorithm and get an animation object (`commands array`).
+### `description`
+A `string` of what the user will see for a description of this problem. It's displayed in the algorithm card on the algorithm content page (Home Page).
+<br><br>
+<img src="https://user-images.githubusercontent.com/3074923/115435052-5a627100-a201-11eb-9776-1bd59ffbe037.png" width=600>
+<br><br>
+
+### `helpTextMap`
+This is a `number: string` mapping, where the `number` represents a pseudocode line number, and the helpTextMap is a description of that text in words, as opposed to pseudocode.
+
+An interesting thing with this however, the feature to substitute variables into these descriptions has been implemented: for example, the string:
+```
+While there is still a man without a match, select the first one (%man%)
+```
+May be displayed to the user as:
+```
+While there is still a man without a match, select the first one (man5)
+```
+Where `%man%` is substituted for `man5`.
