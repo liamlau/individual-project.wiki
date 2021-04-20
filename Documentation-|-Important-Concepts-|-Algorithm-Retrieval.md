@@ -50,3 +50,15 @@ May be displayed to the user as:
 While there is still a man without a match, select the first one (man5)
 ```
 Where `%man%` is substituted for `man5`.
+
+To do this, there are a couple systems at work: first is the logging of `Steps` ([Algorithm Implementation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation)) and the second is the [`ExecutionService`](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service).
+
+For step logging, each step keeps a track of the variables to be displayed to the user at this step, for example, a step may be logged as:
+```
+this.update(3, {"%man%": currentMan.name})
+```
+The `update` function then takes the second parameter and puts it into `stepVariables`.
+
+Then, the `ExecutionService` takes `stepVariables` and uses (with the function `generateDescriptions`) it to substitute %man% with currentMan.name in the description.
+
+### `helpTextMap`
