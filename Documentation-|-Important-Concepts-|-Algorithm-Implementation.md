@@ -88,11 +88,20 @@ Where `descriptions` will just be an empty array until populated in `ExecutionSe
 Matching algorithm:
 ```
 match(): AlgorithmData {
+    // initialisation happens before match()
     this.update(1);
 
     while (should still match) {
         this.currentlySelectedAgents = [];    // this clears the agents that are currently highlighted in green
         this.relevantPreferences = [];    // this clears the agents that are shown when "Only Show Relevant Preferences" is toggled
+
+        <logic for line 2 in pseudocode>
+        this.update(2, {"%man%": man.name});
+
+        <logic for line 3 in pseudocode>
+        this.currentLines.push([man["name"].substring(3), woman["name"].substring(5), "red"])    // draws a red line between current man and woman
+        this.update(3, 
+
     }
 }
 ```
