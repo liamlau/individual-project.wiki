@@ -3,7 +3,7 @@ This wiki page documents the process of adding a new algorithm to the app.
 ## 1. Identify the algorithm you want to add
 - For example: Stable Marriage (Men - Women) using the Extended Gale Shapley Stable Matching algorithm
 
-## 2. Create a folder under src/app/algorithm-page/algorithms with the id of your algorithm
+## 2. Create a folder under src/app/algorithm-page/algorithms/algorithm-services with the id of your algorithm
 - So, I will create a folder called "smp-man-egs" (**S**table **M**arriage **P**roblem, **Man**-oriented, using the **E**xtended **G**ale **S**hapley algorithm)
 
 ## 3. Open a terminal/console/command prompt of your choosing and navigate to that folder
