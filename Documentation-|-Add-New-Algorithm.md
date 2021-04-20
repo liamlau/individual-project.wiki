@@ -18,6 +18,7 @@ This wiki page documents the process of adding a new algorithm to the app.
 
 ## 5. Go into <name of your service>.service.ts and make it `extends MatchingAlgorithm`
 - So, I would add `extends MatchingAlgorithm` to the class signature (on line 6 by default)
+- Do this if you want to create an algorithm from scratch, but extend from Extended Gale-Shapley if you want to use that algorithm, etc.
 - Doing so will require you to implement match(), an abstract class that should result in a stable matching and all of the side effects for the playback to run
 - You will have to either call super() in the constructor, or remove it
 
