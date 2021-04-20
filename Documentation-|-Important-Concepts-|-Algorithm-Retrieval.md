@@ -61,4 +61,18 @@ The `update` function then takes the second parameter and puts it into `stepVari
 
 Then, the `ExecutionService` takes `stepVariables` and uses (with the function `generateDescriptions`) it to substitute %man% with currentMan.name in the description.
 
-### `helpTextMap`
+### `code`
+This is an `Array<string>` (array of strings) used to store the pseudocode for a problem. I wasn't sure how to best store the pseudocode for each problem, but this seems like the best method of the ones tested (I tried storing as separate components, in HTML (pre tag)). Having the code here lets everything problem related be in the one place.
+
+Each pseudocode line is just another entry in the array, with tabs represented with `\t`, so the lines:
+```
+while some man m is free, do:
+    w = next most preferred woman on m's list;
+```
+would be represented as:
+```
+code: [
+    "while some man m is free, do:",
+    "\tw = next most preferred woman on m's list;"
+]
+```
