@@ -29,11 +29,17 @@ This wiki page documents the process of adding a new algorithm to the app.
 - There is a commented out template of a element in this data structure on line 8
 - You can use the [Algorithm Retrieval Service Guide]() for help and details on how to do this properly (and what everything does)
 
-## 8. Add an entry to `pluralMap` in algorithm-retrieval.service.ts
+## 8. Add an entry to `pluralMap` in `algorithm-retrieval.service.ts`
 - This is so the program knows what the plural for your agent name is (man --> men, resident --> residents)
 - This could be reworked to use the Pluralize library, however the easy, lightweight version is just to trust the developer to put the plural in
 - So, I would add ["Man", "Men"] and ["Woman", "Women"] to pluralMap if it wasn't there already
 - Once you've done that you need to put the HTML in for the algorithm to show up on the Home Page
 
-## 9. Done!
+## 9. Inject your algorithm service into the constructor of `algorithm-retrieval.service.ts`
+- You can follow the format of the currently injected services
+- Should be of the form:
+- `public <service variable name>: <name of algorithm service>`
+- You'll also need to import it into the `AlgorithmRetrieval` service, but an IDE like VS Code will help you with this
+
+## 10. Done!
 - Your algorithm should work now if it returns and logs the appropriate information for the canvas!
