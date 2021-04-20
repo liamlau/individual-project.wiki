@@ -19,7 +19,7 @@ An integer denoting the current line of pseudocode this command points to. This 
 A string array storing the proposing agents without a match. This is shown to the user as part of the sidebar in the algorithm page.
 
 #### `stepVariables`
-A map used to link placeholders defined by a developer to variables.
+A map used to link placeholders defined by a developer to variables - explained more [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval).
 
 #### `group1CurrentPreferences`
 A <String, Array<String>> map of either group 1 or group 2's preference lists. These preferences are stored in the form:
