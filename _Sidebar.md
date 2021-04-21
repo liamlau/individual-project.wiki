@@ -10,7 +10,6 @@
 
 
 ## Design
-- [Target Audience](https://github.com/liamlau/individual-project/wiki/Design-%7C-Target-Audience)
 - [Development Ideas](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Development-Ideas)
 - [Old Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Software-Architecture-Design)
 - [Finished Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Finished-Software-Architecture-Design)
