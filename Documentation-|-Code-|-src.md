@@ -12,34 +12,18 @@ and as such, will be labelled as (component) instead of that being explicitly ty
 
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
-    - algorithm-page
+    - algorithm-page (component)
     - animations
         - `fadeAnimation.ts`
-    - home-page
-        - about-content
-            - `about-content.component.html`
-            - `about-content.component.scss`
-            - `about-content.component.spec.ts`
-            - `about-content.component.ts`
-        - algorithm-content
-            - `algorithm-content.component.html`
-            - `algorithm-content.component.scss`
-            - `algorithm-content.component.spec.ts`
-            - `algorithm-content.component.ts`
-            - algorithm-card
-                - `algorithm-card.component.html`
-                - `algorithm-card.component.scss`
-                - `algorithm-card.component.spec.ts`
-                - `algorithm-card.component.ts`
-        - feedback-banner
-        - feedback-content
-        - home-content
-        - icon-banner
-        - navbar
-        - `home-page.component.html`
-        - `home-page.component.scss`
-        - `home-page.component.spec.ts`
-        - `home-page.component.ts`
+    - home-page (component)
+        - about-content (component)
+        - algorithm-content (component)
+            - algorithm-card (component)
+        - feedback-banner (component)
+        - feedback-content (component)
+        - home-content (component)
+        - icon-banner (component)
+        - navbar (component)
     - routing
     - utils
     - `algorithm-retrieval.service.spec.ts`
