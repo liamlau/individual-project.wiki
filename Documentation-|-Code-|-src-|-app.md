@@ -18,4 +18,18 @@ This is the specific folder that contains all components and services of the app
 - `app.module.ts`
 
 ## File Explanation
-#### 
+#### `algorithm-retrieval.service.spec.ts`
+
+#### `algorithm-retrieval.service.ts`
+
+#### `Algorithm.ts`
+
+#### `app.component.html`
+
+#### `app.component.scss`
+
+#### `app.component.spec.ts`
+
+#### `app.component.ts`
+
+#### `app.module.ts`
