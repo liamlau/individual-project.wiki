@@ -9,3 +9,5 @@ The aim of this project is to design a web app for visualising matching algorith
 As an illustration, here http://algorithm.wyzdq.top/match/home is a web app for animating the stable marriage algorithm. This was designed by an MSc IT student in the 2019/2020 session.
 
 For inspiration, you can also check out the VisuAlgo website at https://visualgo.net/en.
+
+The target audience for this application was primarily people with little or no matching algorithm experience.
