@@ -4,6 +4,7 @@
 - [Installation](https://github.com/liamlau/individual-project/wiki/Installation-Information)
 - [Development Plan](https://github.com/liamlau/individual-project/wiki/Development-Plan)
 - [Status Report (December)](https://github.com/liamlau/individual-project/wiki/Status-Report)
+- [Dissertation](https://github.com/liamlau/individual-project/wiki/Dissertation)
 
 
 ## Design
