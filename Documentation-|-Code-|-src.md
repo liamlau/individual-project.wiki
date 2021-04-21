@@ -1,5 +1,6 @@
 This is where all of the source code for the project is located. The structure is shown below.
 
+## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
     - algorithm-page
     - animations
