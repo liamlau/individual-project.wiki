@@ -99,11 +99,16 @@ After the structure, I'll explain the files that are in this base directory.
 ## File Explanation
 
 ### `customAngularTheme.scss`
-A custom "hack" file to change the default Angular theme to the colours I wanted. I should have used [this](https://material.angular.io/guide/theming) to change the colours, but I didn't actually get round to it! Just ended up copying the original and using CTRL+F to replace the colours I wanted.
+A custom "hack" file to change the default Angular theme to the colours I wanted. I should have used [this](https://material.angular.io/guide/theming) to change the colours, but I didn't actually get round to it! Just ended up copying the original and using CTRL+F to replace all the colours I wanted.
 
 Changes the original purple to blue and the accent colour to black to match a Google type theme for components.
 
 ### `favicon.ico`
+The favicon for the web app! I haven't changed this from the original Angular web app favicon, so it is currently this:
+
+![favicon - Copy](https://user-images.githubusercontent.com/3074923/115609426-6b81af80-a2df-11eb-9e12-0a18b3849164.png)
+
+Feel free to change this to whatever you feel would be more appropriate! I never got round to it unfortunately!
 
 ### `index.html`
 
