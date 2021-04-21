@@ -7,7 +7,11 @@ This is where all of the source code for the project is located. The structure i
         - `descriptions.mp4`
     - images
 - [environments](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-environments)
+    - `environment.prod.ts`
+    - `environment.ts`
 - [stylings](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-stylings)
+    - `_colors.scss`
+    - `_fonts.scss`
 - `customAngularTheme.scss`
 - `favicon.ico`
 - `index.html`
