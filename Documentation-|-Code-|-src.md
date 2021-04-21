@@ -8,7 +8,7 @@ All components have the file structure:
     - `about-content.component.spec.ts`
     - `about-content.component.ts`
 
-and as such, will be labelled as (component) instead of that being explicitly typed out.
+and as such, will be labelled as (component) instead of that being explicitly typed out for most cases.
 
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
