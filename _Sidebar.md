@@ -39,7 +39,7 @@
 - [Playback Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
 - [Canvas Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
 
-#### Matching Algorithm Implementations
+#### Important Files
 - [MatchingAlgorithm.ts](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts)
 
 #### Code
