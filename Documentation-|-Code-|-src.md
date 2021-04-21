@@ -1,4 +1,4 @@
-This is where all of the source code for the project is located. The structure is shown below. Click on a folder to see what the files in that folder are used for! I've done my best to document every file to the best of my ability.
+This is where all of the source code for the project is located. The structure is shown below. Click on a folder/component/service to see what the files in that folder are used for! I've done my best to document every file to the best of my ability.
 
 All components have the file structure:
 
@@ -8,22 +8,65 @@ All components have the file structure:
     - `about-content.component.spec.ts`
     - `about-content.component.ts`
 
-and as such, will be labelled as (component) instead of that being explicitly typed out for most cases.
+and as such, will be labelled as (`component`) instead of that being explicitly typed out for most cases.
+
+Likewise, services will be denoted (`service`) and have the form:
+
+- canvas
+    - `canvas.service.spec.ts`
+    - `canvas.service.ts`
+
+After the structure, I'll explain the files that are in this base directory.
 
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
-    - algorithm-page (component)
+    - algorithm-page (`component`)
+        - algorithms
+        - animations
+            - abstract-classes
+                - `EgsOneToMany.ts`
+                - `ExtendedGaleShapley.ts`
+                - `GaleShapley.ts`
+                - `MatchingAlgorithm.ts`
+            - algorithm-services
+                - hr-resident-egs (`service`)
+                - smp-man-egs (`service`)
+                - smp-man-gs (`service`)
+            - interfaces
+                - `Agent.ts`
+                - `AlgorithmData.ts`
+                - `Hospital.ts`
+                - `Man.ts`
+                - `Step.ts`
+        - services
+            - canvas (`service`)
+            - execution (`service`)
+            - playback (`service`)
+        - algorithm-navbar (`component`)
+        - animation-container (`component`)
+            - agent-titles (`component`)
+            - canvas-display (`component`)
+        - animation-guide-dialog (`component`)
+        - code-display (`component`)
+        - edit-preferences-dialog (`component`)
+        - mat-animated-icon (`component`)
+        - playback-controls (`component`)
+        - sidebar (`component`)
+            - alg-description (`component`)
+            - execution-log (`component`)
+            - free-agents (`component`)
+            - pseudocode (`component`)
+    - home-page (`component`)
+        - about-content (`component`)
+        - algorithm-content (`component`)
+            - algorithm-card (`component`)
+        - feedback-banner (`component`)
+        - feedback-content (`component`)
+        - home-content (`component`)
+        - icon-banner (`component`)
+        - navbar (`component`)
     - animations
         - `fadeAnimation.ts`
-    - home-page (component)
-        - about-content (component)
-        - algorithm-content (component)
-            - algorithm-card (component)
-        - feedback-banner (component)
-        - feedback-content (component)
-        - home-content (component)
-        - icon-banner (component)
-        - navbar (component)
     - routing
     - utils
     - `algorithm-retrieval.service.spec.ts`
@@ -54,3 +97,20 @@ and as such, will be labelled as (component) instead of that being explicitly ty
 - `test.ts`
 
 ## File Explanation
+
+### `customAngularTheme.scss`
+A custom "hack" file to change the default Angular theme to the colours I wanted. I should have used [this](https://material.angular.io/guide/theming) to change the colours, but I didn't actually get round to it! Just ended up copying the original and using CTRL+F to replace the colours I wanted.
+
+Changes the original purple to blue and the accent colour to black to match a Google type theme for components.
+
+### `favicon.ico`
+
+### `index.html`
+
+### `main.ts`
+
+### `polyfill.ts`
+
+### `styles.scss`
+
+### `test.ts`
