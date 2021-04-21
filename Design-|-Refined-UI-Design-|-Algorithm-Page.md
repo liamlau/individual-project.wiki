@@ -1,3 +1,5 @@
+Head to the [User Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-User-Guide) if you want to see the implemented UI!
+
 ### Algorithm (Animation) Page Wireframe (barebones)
 ![Algorithm Page - Wireframe Design (Hidden Code)](https://user-images.githubusercontent.com/3074923/115560574-a1597080-a2ac-11eb-86a2-1ff4146db38b.png)
 
