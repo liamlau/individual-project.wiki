@@ -1,4 +1,4 @@
-This is where all of the source code for the project is located. The structure is shown below.
+This is where all of the source code for the project is located. The structure is shown below. Click on a folder to see what the files in that folder are used for! I've done my best to document every file to the best of my ability.
 
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
