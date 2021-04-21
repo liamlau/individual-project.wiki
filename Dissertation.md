@@ -1,4 +1,4 @@
-[Here's](https://docs.google.com/viewer?url=https://github.com/liamlau/individual-project/files/6353059/2314991l.pdf) the link to my dissertation on this project. The title and contents pages are shown below.
+[Here's](https://docs.google.com/viewer?url=https://github.com/liamlau/individual-project/files/6353059/2314991l.pdf) the link to my dissertation on this project (If it doesn't work, try refreshing the page!). The title and contents pages are shown below.
 
 <img src="https://user-images.githubusercontent.com/3074923/115602133-7f74e380-a2d6-11eb-9ae6-8a09e14a8f02.png" width=600>
 <br><br>
