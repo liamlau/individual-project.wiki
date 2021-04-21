@@ -1,6 +1,19 @@
 This is where all of the source code for the project is located. The structure is shown below.
 
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
+    - algorithm-page
+    - animations
+    - home-page
+    - routing
+    - utils
+    - `algorithm-retrieval.service.spec.ts`
+    - `algorithm-retrieval.service.ts`
+    - `Algorithm.ts`
+    - `app.component.html`
+    - `app.component.scss`
+    - `app.component.spec.ts`
+    - `app.component.ts`
+    - `app.module.ts`
 - [assets](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-assets)
     - animations
         - `algAnimation.mp4`
