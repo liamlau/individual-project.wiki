@@ -119,3 +119,13 @@ match(): AlgorithmData {
     }
 }
 ```
+
+## Canvas Features
+#### Draw line between agents
+Use `this.currentLines.push([<LHS agent name>, <RHS agent name>, <colour of line>])`
+- Example: `this.currentLines.push([man["name"].substring(3), woman["name"].substring(5), "green"]);`
+- The colour is defined in `drawLine` in the `CanvasService`.
+- Currently the only defined colours are "green" and "red".
+
+#### Change colour of preference
+Use `this.changePreferenceStyle(<which preference you want to change - group1 or group2>, <name of whose preference list to change>, <which position to change colour>, <colour of preference>)`
