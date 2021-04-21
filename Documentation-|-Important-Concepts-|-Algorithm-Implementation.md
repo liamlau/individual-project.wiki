@@ -100,8 +100,22 @@ match(): AlgorithmData {
 
         <logic for line 3 in pseudocode>
         this.currentLines.push([man["name"].substring(3), woman["name"].substring(5), "red"])    // draws a red line between current man and woman
-        this.update(3, 
+        change man preference preference colour with this.changePreferenceStyle(...);    // highlight woman's letter in man's preference list
+        change woman preference preference colour with this.changePreferenceStyle(...);    // highlight man's number in woman's preference list
 
+        this.update(3, {"%woman%": woman.name, "%man%": man.name});
+
+        this.update(4, {"%woman%": woman.name})    // pseudocode line 4 is checking if, so no logic required
+        if (woman has no match) {
+            // then match
+            <logic for line 5 in pseudocode>
+            <remove red line between man and woman>
+            <make woman's preference letter in man's list green>
+            <make man's preference number in woman's list green>
+            <add green line between man and woman to this.currentLines>
+            this.update(5, {"%woman%": woman.name, "%man%": man.name});
+        }
+        ...
     }
 }
 ```
