@@ -111,11 +111,20 @@ The favicon for the web app! I haven't changed this from the original Angular we
 Feel free to change this to whatever you feel would be more appropriate! I never got round to it unfortunately!
 
 ### `index.html`
+The root `html` file for the project. This is where all of the `html` starts for the project - line 20:
+```
+<app-root></app-root>
+``
+denotes this is where the Angular template code specified will be placed. This is auto-generated, and you generally shouldn't change this file (only for adding libraries (JS, SCSS, CSS).
 
 ### `main.ts`
+Auto-generated root TypeScript file for the Angular app to work.
 
 ### `polyfill.ts`
+Auto-generated root TypeScript file for the Angular app to work.
 
 ### `styles.scss`
+Base `scss` stylesheet that applies to every `HTML` template in the application. Global styles go here.
 
 ### `test.ts`
+Auto-generated root TypeScript file for Angular tests to work.
