@@ -19,8 +19,10 @@ This is the specific folder that contains all components and services of the app
 
 ## File Explanation
 #### `algorithm-retrieval.service.spec.ts`
+Test file for the `AlgorithmRetrieval` service.
 
 #### `algorithm-retrieval.service.ts`
+The `AlgorithmRetrieval` 
 
 #### `Algorithm.ts`
 
