@@ -33,3 +33,5 @@ This is where all of the source code for the project is located. The structure i
 - `polyfill.ts`
 - `styles.scss`
 - `test.ts`
+
+## File Explanation
