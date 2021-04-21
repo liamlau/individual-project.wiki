@@ -5,6 +5,8 @@
 - [Development Plan](https://github.com/liamlau/individual-project/wiki/Development-Plan)
 - [Status Report (December)](https://github.com/liamlau/individual-project/wiki/Status-Report)
 - [Dissertation](https://github.com/liamlau/individual-project/wiki/Dissertation)
+- [Presentation](https://github.com/liamlau/individual-project/wiki/Presentation)
+- [Timelog](https://github.com/liamlau/individual-project/wiki/Timelog)
 
 
 ## Design
