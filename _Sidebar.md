@@ -25,7 +25,6 @@
 - [Algorithm Page](https://github.com/liamlau/individual-project/wiki/Design-%7C-Refined-UI-Design-%7C-Algorithm-Page)
 
 ## Documentation
-- [Documentation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Documentation-Guide)
 - [User Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-User-Guide)
 - [Developer Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Developer-Guide)
 - [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
