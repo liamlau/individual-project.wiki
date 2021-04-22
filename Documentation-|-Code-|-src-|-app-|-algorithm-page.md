@@ -3,7 +3,8 @@ The folder containing the bulk of the application: where the algorithm is execut
 # Structure
 - algorithm-page (`component`)
     - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-algorithms)
-    - animations
+        - ...
+    - [animations](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-algorithms)
         - abstract-classes
             - `EgsOneToMany.ts`
             - `ExtendedGaleShapley.ts`
@@ -20,9 +21,9 @@ The folder containing the bulk of the application: where the algorithm is execut
             - `Man.ts`
             - `Step.ts`
     - services
-        - canvas (`service`)
-        - execution (`service`)
-        - playback (`service`)
+        - [canvas](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service) (`service`)
+        - [execution](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service) (`service`)
+        - [playback](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service) (`service`)
     - algorithm-navbar (`component`)
     - animation-container (`component`)
         - agent-titles (`component`)
