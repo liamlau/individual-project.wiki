@@ -1,5 +1,38 @@
 This is an Angular service that stores the information of all implemented algorithms. It also stores the application-wide "memory" of what the currentAlgorithm is, and how many group1 and group2 agents should be rendered to the user.
 
+# Instance Variables
+#### `currentAlgorithm: Algorithm`
+The global memory of what algorithm has been selected by the user.
+
+#### `numberOfGroup1Agents: number`
+As described, the number of group1 agents to be shown in the animation. Assigned by the user from the AlgorithmContent page form.
+
+#### `numberOfGroup2Agents: number`
+As described, the number of group2 agents to be shown in the animation. Assigned by the user from the AlgorithmContent page form.
+
+#### `mapOfAvailableAlgorithms: Map<String, Algorithm>`
+Storage of all available matching problems. Explained below in Section "Problem Visualisation"
+
+#### `pluralMap: Map<string, string>`
+Keeps track of plurals for agent names to ensure correct grammar :)
+```
+  pluralMap: Map<string, string> = new Map([
+    ["Man", "Men"],
+    ...
+  ]);
+```
+Add a plural here if you're adding a new type of agent!
+
+# Methods
+
+#### `constructor(...)`
+The services for all currently implemented problems are injected here so they can be referred to in `mapOfAvailableAlgorithms`.
+
+#### `getListOfAvailableAlgorithms(): Array<Algorithm>`
+Getter: gets and returns a list of problems from the `mapOfAvailableAlgorithms` map.
+
+# Problem Visualisation
+
 Below is a representation of a problem in code:
 <br><br>
 ![image](https://user-images.githubusercontent.com/3074923/115432505-597c1000-a1fe-11eb-8ebb-ff9e64c4df47.png)
