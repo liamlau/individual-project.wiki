@@ -29,6 +29,14 @@ A folder storing all of the files required to execute the matching algorithms fo
 #### [MatchingAlgorithm.ts](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts)
 
 ## algorithm-services
+#### hr-resident-egs
+The service for the resident-oriented version of the Hospitals/Residents problem.
+
+#### smp-man-egs (`service`)
+The service for the man-oriented, Extended Gale-Shapley version of the Stable Marriage problem.
+
+#### smp-man-gs (`service`)
+The service for the man-oriented, Gale-Shapley version of the Stable Marriage problem.
 
 ## interfaces
 A folder storing all interfaces needed for matching algorithms.
