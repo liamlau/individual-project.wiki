@@ -11,4 +11,13 @@ The Home Page for the application. The Home Page consists of 4 main sections, Ho
     - icon-banner (`component`)
     - navbar (`component`)
 
-# Component Explanation
+# Components
+#### Home Content
+![Group 9](https://user-images.githubusercontent.com/3074923/115780806-7d338780-a3b1-11eb-9e5a-5e267ddfb590.png)
+
+#### About Content
+![Group 10](https://user-images.githubusercontent.com/3074923/115781492-5de92a00-a3b2-11eb-91b2-940c4ea2bbe2.png)
+
+#### Algorithms Content
+
+#### Feedback Content
