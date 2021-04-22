@@ -28,7 +28,6 @@ The folder containing the bulk of the application: where the algorithm is execut
         - agent-titles (`component`)
         - canvas-display (`component`)
     - animation-guide-dialog (`component`)
-    - code-display (`component`)
     - edit-preferences-dialog (`component`)
     - mat-animated-icon (`component`)
     - playback-controls (`component`)
