@@ -39,4 +39,11 @@ The folder containing the bulk of the application: where the algorithm is execut
         - pseudocode (`component`)
 
 # Components
-![Group 19](https://user-images.githubusercontent.com/3074923/115783901-58d9aa00-a3b5-11eb-9af4-a16a33521535.png)
+## Algorithm Page
+![Group 19 (1)](https://user-images.githubusercontent.com/3074923/115784085-90485680-a3b5-11eb-8858-f0819b63a31e.png)
+
+## Sidebar
+
+## Animation Container
+
+## Playback Controls
