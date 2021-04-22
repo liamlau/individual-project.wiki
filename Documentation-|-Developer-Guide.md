@@ -16,6 +16,8 @@ If you want to know what any of the components do, go to their respective docume
 
 ## Important Links:
 
+I'd recommend going through every file in the wiki if you're wanting to add to the application, but here's some really important stuff.
+
 #### User Guide
 To see all of the features of the app, have a look at the [User Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-User-Guide).
 
