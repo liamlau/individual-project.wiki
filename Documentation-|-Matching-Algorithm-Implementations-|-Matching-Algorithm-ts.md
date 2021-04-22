@@ -34,3 +34,43 @@ The main container superclass all algorithms extend from. Contains common functi
 #### `algorithmData: AlgorithmData`
 
 #### `stable: boolean`
+
+## Methods
+
+#### `initialise(numberOfAgents: number, numberOfGroup2Agents: number = numberOfAgents)`
+
+#### `generateAgents()`
+
+#### `generatePreferences()`
+
+#### `populatePreferences(preferences: Map<String, Array<String>>)`
+
+#### `shuffle(array: Array<Object>)`
+
+#### `getGroupRankings(agents: Map<String, Agent>): Map<String, Array<String>>`
+
+#### `clone(mapIn: Map<String, Array<String>>): Map<String, Array<String>>`
+
+#### `update(step: number, stepVariables?: Object)`
+
+#### `getMatches(): Map<String, Array<String>>`
+
+#### `findPositionInMatches(currentAgent: Agent, agentToFind: Agent): number`
+
+#### `findPositionInOriginalMatches(currentAgent: Agent, agentToFind: Agent): number`
+
+#### `getLastCharacter(name: string)`
+
+#### `checkArrayEquality(a: Array<string>, b: Array<string>)`
+
+#### `removeArrayFromArray(a: Array<Array<string>>, b: Array<string>)`
+
+#### `changePreferenceStyle(preferenceList: Map<String, Array<String>>, person: string, position: number, style: string)`
+
+#### `checkStability(allMatches: Map<String, Array<String>>): boolean`
+
+#### `getLastMatch(currentAgent: String, agentMatches: Array<String>): number`
+
+#### `abstract match(): AlgorithmData`
+
+#### `run(numberOfAgents: number, numberOfGroup2Agents: number = numberOfAgents, preferences: Map<String, Array<String>>): AlgorithmData`
