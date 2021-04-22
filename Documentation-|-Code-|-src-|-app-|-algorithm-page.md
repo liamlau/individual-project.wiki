@@ -1,3 +1,5 @@
+The folder containing the bulk of the application: where the algorithm is executed and animated to the user.
+
 # Structure
 - algorithm-page (`component`)
     - algorithms
@@ -35,3 +37,6 @@
         - execution-log (`component`)
         - free-agents (`component`)
         - pseudocode (`component`)
+
+# Components
+![Group 19](https://user-images.githubusercontent.com/3074923/115783901-58d9aa00-a3b5-11eb-9af4-a16a33521535.png)
