@@ -18,7 +18,7 @@ The folder containing the bulk of the application: where the algorithm is execut
             - `Hospital.ts`
             - `Man.ts`
             - `Step.ts`
-    - [animations](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-algorithms)
+    - [animations](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-animations)
        - `algorithm-animation.service.ts`
        - `algorithm-animation.service.spec.ts`
     - services
