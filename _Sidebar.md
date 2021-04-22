@@ -12,7 +12,6 @@
 ## Design
 - [Development Ideas](https://github.com/liamlau/individual-project/wiki/Design-%7C-Initial-Thoughts-%7C-Development-Ideas)
 - [Old Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Software-Architecture-Design)
-- [Finished Software Architecture Design](https://github.com/liamlau/individual-project/wiki/Design-%7C-Finished-Software-Architecture-Design)
 - [Stable Marriage Problem](https://github.com/liamlau/individual-project/wiki/Design-%7C-Stable-Marriage-Problem)
 - [Hospital/Residents Problem](https://github.com/liamlau/individual-project/wiki/Design-%7C-Hospital-Residents-Problem)
 - [Visualisation](https://github.com/liamlau/individual-project/wiki/Design-%7C-Visualisation)
