@@ -3,8 +3,16 @@ This folder holds all files related to routing in the app; where routing is movi
 ## Files
 
 #### `algorithm-guard.ts`
+This is a file that defines a "guard", that is a condition for a specific page being loaded. This condition is declared in this file:
+```
+if (this.algorithmService.currentAlgorithm) {
+    return true; 
+}
+```
+which, when used in `app-routing.module.ts`, blocks access to the algorithm animation page until an algorithm has been selected.
 
 #### `algorithm-guard.spec.ts`
+The test file for the algorithm page guard.
 
 #### `app-routing.module.ts`
 This is the file that defines all routes in the application - that is, which URL links to which components.
