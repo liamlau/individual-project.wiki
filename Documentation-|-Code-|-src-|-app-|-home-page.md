@@ -19,5 +19,7 @@ The Home Page for the application. The Home Page consists of 4 main sections, Ho
 ![Group 10](https://user-images.githubusercontent.com/3074923/115781492-5de92a00-a3b2-11eb-91b2-940c4ea2bbe2.png)
 
 #### Algorithms Content
+![Group 13](https://user-images.githubusercontent.com/3074923/115782209-4fe7d900-a3b3-11eb-8fd4-ecf554568eaa.png)
 
 #### Feedback Content
+![Group 14](https://user-images.githubusercontent.com/3074923/115782571-ba007e00-a3b3-11eb-9168-d7ae87bd6a80.png)
