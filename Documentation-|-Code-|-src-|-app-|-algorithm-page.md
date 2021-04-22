@@ -2,7 +2,7 @@ The folder containing the bulk of the application: where the algorithm is execut
 
 # Structure
 - algorithm-page (`component`)
-    - algorithms
+    - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-algorithms)
     - animations
         - abstract-classes
             - `EgsOneToMany.ts`
