@@ -33,4 +33,4 @@ The main container superclass all algorithms extend from. Contains common functi
 
 #### `algorithmData: AlgorithmData`
 
-#### stable: boolean`
+#### `stable: boolean`
