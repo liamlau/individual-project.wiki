@@ -46,5 +46,3 @@ The folder containing the bulk of the application: where the algorithm is execut
 
 ## Animation Container
 ![Group 25](https://user-images.githubusercontent.com/3074923/115784973-c0442980-a3b6-11eb-80a9-1d346dcb329f.png)
-
-## Playback Controls
