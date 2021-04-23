@@ -15,3 +15,6 @@ If you want to know what this project can do, have a look at the [User Guide](ht
 
 Or maybe you want to develop for this? Check out the [Developer Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Developer-Guide) for what pages would be useful for you!
 
+## 📚 Other Important Pages
+- [Presentation](https://github.com/liamlau/individual-project/wiki/Presentation) - A 10 minute video of this project
+- [Dissertation](https://github.com/liamlau/individual-project/wiki/Dissertation) - The dissertation produced for this project
