@@ -21,8 +21,8 @@ After the structure, I'll explain the files that are in this base directory.
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
     - [algorithm-page](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page) (`component`)
-        - algorithms
-        - animations
+        - [algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-algorithms)
+        - [animations](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page-%7C-animations)
             - abstract-classes
                 - `EgsOneToMany.ts`
                 - `ExtendedGaleShapley.ts`
@@ -38,10 +38,10 @@ After the structure, I'll explain the files that are in this base directory.
                 - `Hospital.ts`
                 - `Man.ts`
                 - `Step.ts`
-        - services
-            - canvas (`service`)
-            - execution (`service`)
-            - playback (`service`)
+            - services
+                - [canvas](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service) (`service`)
+                - [execution](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service) (`service`)
+                - [playback](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service) (`service`)
         - algorithm-navbar (`component`)
         - animation-container (`component`)
             - agent-titles (`component`)
