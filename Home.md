@@ -5,21 +5,13 @@ For more information on the project, head to the [Project Information](https://g
 
 I'm creating this app with [Angular](https://angular.io/). Look at the [Installation Wiki Page](https://github.com/liamlau/individual-project/wiki/Installation-Information) for details on how to run this locally on your machine.
 
-## 📄 Wiki Structure
+## 📄 Wiki Contents
 
-Click on any of the links below to see all of the pages in that section.
+Use the sidebar to the right to navigate the wiki for this project!
 
-You can also navigate using the sidebar on the right.
+This wiki tackles everything about the project from [General Project Information](https://github.com/liamlau/individual-project/wiki/Project-Information) to specifics about the [entire codebase](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src)!
 
-<hr>
+If you want to know what this project can do, have a look at the [User Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-User-Guide)!
 
-### [General Information](https://github.com/liamlau/individual-project/wiki/General-Information-Pages)
-
-### [Design](https://github.com/liamlau/individual-project/wiki/Design-Pages)
-
-### [Documentation](https://github.com/liamlau/individual-project/wiki/Documentation-Pages)
-
-### [Research](https://github.com/liamlau/individual-project/wiki/Research-Pages)
-
-### [Meeting Notes](https://github.com/liamlau/individual-project/wiki/Meeting-Notes-Pages)
+Or maybe you want to develop for this? Check out the [Developer Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Developer-Guide) for what pages would be useful for you!
 
