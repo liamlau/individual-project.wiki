@@ -65,6 +65,17 @@ This button does what it says on the tin! It'll change out all of the preference
 
 ### J - Edit Preferences
 Using this, you can change the preferences you see on screen to whatever you want (within matching algorithm rules!) You could use this to better understand certain concepts!
+<br><br>
+![image](https://user-images.githubusercontent.com/3074923/115865465-43559600-a430-11eb-8bd4-9d7242ce0026.png)
+<br><br>
+
+New preferences have to be in the form `<man/woman number>: <preferences separated by commas>`, for example:
+```
+1: A, B, D, E, C
+```
+When changing the number of agents, the preferences will automatically change to be valid!
+
+When done, click `Generate!` and your new preferences will update the animation!
 
 ### K - Only Show Relevant Preferences
 This will hide all preferences that aren't the ones currently being processed. Try playing the animation and then toggling this button to see how it works!
