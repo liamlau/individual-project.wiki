@@ -20,18 +20,66 @@ freeAgentsOfGroup1 = [man1, man2, man3...];
 ```
 
 #### `group1Agents: Map<String, Agent>`
+A map to the group1 agents as Objects (specifically the Agent object).
+
+This will be in the form (for SM):
+```
+group1Agents = {
+    "man1": {
+        name: "man1",
+        match: [A]
+        ranking: [A, B, C, E, D]
+    },
+    ...
+}
+```
+
+`match` is an array to accommodate HR (where there can be more than one match) as well as SM - i.e. so both can share the same code.
+
+Both `match` and `ranking` will store the objects for women (for SM).
+
+So, `man1` is currently matched to `womanA` and his preferences, from most liked to least liked: A, B, C, E, D.
 
 #### `group2Agents: Map<String, Agent>`
-
-#### `originalGroup1CurrentPreferences: Map<String, Array<String>>`
-
-#### `originalGroup2CurrentPreferences: Map<String, Array<String>>`
+Conversely from `group1Agents`, this will store the second group of agents (RHS). For SM, this would store the women in a similar format as the men.
 
 #### `group1CurrentPreferences: Map<String, Array<String>>`
+Stores the up-to-date preferences for all group 1 agents. For SM, is of the form:
+```
+group1CurrentPreferences = {
+    "man1": [A, B, C, E, D],
+    "man2": [D, E, A, C, B],
+    ...
+}
+```
+
+This is the data structure that is logged as part of the animation system. It may change during execution, but is used with a highlighting system to change the colour of these preferences when passed to the Canvas service.
 
 #### `group2CurrentPreferences: Map<String, Array<String>>`
+Similar to group1CurrentPreferences, but for group2. For SM, of the format:
+```
+group2CurrentPreferences = {
+    "womanA": [4, 2, 1, 5, 3],
+    "womanB": [1, 2, 3, 5, 4],
+    ...
+}
+```
+
+#### `originalGroup1CurrentPreferences: Map<String, Array<String>>`
+Stores the original preferences (unchanged) of group1. This is for making stability checks at the end to ensure no errors occurred.
+
+#### `originalGroup2CurrentPreferences: Map<String, Array<String>>`
+Same as `originalGroup1CurrentPreferences` but for group2.
 
 #### `currentLines: Array<Array<string>>`
+An array of array of strings storing all of the lines that should be rendered to the Canvas service. Will be of the form (for SM):
+```
+currentLines = [
+    ["1", "D", "green"],
+    ["2", "B", "red"]
+]
+```
+This will prompt the Canvas service to draw two lines: a green line between man1 and womanD, as well as a red line between man2 and womanB.
 
 #### `currentlySelectedAgents: Array<string>`
 
