@@ -20,7 +20,7 @@ After the structure, I'll explain the files that are in this base directory.
 
 ## Structure
 - [app](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app)
-    - algorithm-page (`component`)
+    - [algorithm-page](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-algorithm-page) (`component`)
         - algorithms
         - animations
             - abstract-classes
@@ -56,7 +56,7 @@ After the structure, I'll explain the files that are in this base directory.
             - execution-log (`component`)
             - free-agents (`component`)
             - pseudocode (`component`)
-    - home-page (`component`)
+    - [home-page](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-home-page) (`component`)
         - about-content (`component`)
         - algorithm-content (`component`)
             - algorithm-card (`component`)
@@ -65,10 +65,10 @@ After the structure, I'll explain the files that are in this base directory.
         - home-content (`component`)
         - icon-banner (`component`)
         - navbar (`component`)
-    - animations
+    - [animations](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-animations)
         - `fadeAnimation.ts`
-    - routing
-    - utils
+    - [routing](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-routing)
+    - [utils](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-app-%7C-utils)
     - `algorithm-retrieval.service.spec.ts`
     - `algorithm-retrieval.service.ts`
     - `Algorithm.ts`
