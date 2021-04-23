@@ -30,6 +30,7 @@
 - [Requirements (MoSCoW)](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Requirements-(MoSCoW))
 - [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Continuous-Integration)
 - [How to Add a New Algorithm](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm)
+- [Deployment](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Deployment)
 
 
 #### Important Concepts
