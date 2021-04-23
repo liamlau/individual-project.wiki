@@ -27,7 +27,7 @@ This wiki page documents the process of adding a new algorithm to the app.
 
 ## 7. Open algorithm-retrieval.service.ts and add a new JSON object to `mapOfAvailableAlgorithms`
 - There is a commented out template of a element in this data structure on line 8
-- You can use the [Algorithm Retrieval Service Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation) for help and details on how to do this properly (and what everything does)
+- You can use the [Algorithm Retrieval Service Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval) for help and details on how to do this properly (and what everything does)
 
 ## 8. Add an entry to `pluralMap` in `algorithm-retrieval.service.ts`
 - This is so the program knows what the plural for your agent name is (man --> men, resident --> residents)
