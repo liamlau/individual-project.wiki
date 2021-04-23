@@ -82,14 +82,25 @@ currentLines = [
 This will prompt the Canvas service to draw two lines: a green line between man1 and womanD, as well as a red line between man2 and womanB.
 
 #### `currentlySelectedAgents: Array<string>`
+Keeps track of all currentlySelectedAgents - that is, agents to be outlined green as described in [Visualisation](https://github.com/liamlau/individual-project/wiki/Design-%7C-Visualisation). For SM, will be of the form:
+```
+currentlySelectedAgents = ["4", "A"];
+```
+This will prompt the Canvas service to draw green outlines around man4 and womanA, letting a user know those agents are selected.
 
 #### `relevantPreferences: Array<string>`
+Similarly to `currentlySelectedAgents`, this array is used to toggle the visibility of agent preferences when the "Show Only Relevant Preferences" option is on. This attribute is in the same format as `currentlySelectedAgents`.
 
 #### `algorithmSpecificData: Object`
+This Object is for transferring any data not hard-coded into the system. In other words, anything not part of the base feature-set matching algorithms should be sent through this Object.
+
+For example, the capacities for the hospitals in HR should be sent through this Object.
 
 #### `algorithmData: AlgorithmData`
+The returned Object from `run()`. Once processed, should contain all information to replay a matching algorithm animation.
 
 #### `stable: boolean`
+Boolean to denote stability: `false` == not stable, `true` == stable matching.
 
 ## Methods
 
