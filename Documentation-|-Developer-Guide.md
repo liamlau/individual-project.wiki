@@ -21,6 +21,9 @@ I'd recommend going through every file in the wiki if you're wanting to add to t
 #### User Guide
 To see all of the features of the app, have a look at the [User Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-User-Guide).
 
+#### Codebase
+To get an idea of the code, I recommend starting with Documentation/Code in the sidebar and working through every file in order to see what everything does. If you don't want to go through everything, glancing at [src](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src) is useful for understanding the app!
+
 #### Respective Service Pages
 - [Algorithm Retrieval](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval)
 - [Execution](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service)
