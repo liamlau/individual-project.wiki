@@ -167,21 +167,65 @@ matches = {
 ```
 
 #### `findPositionInMatches(currentAgent: Agent, agentToFind: Agent): number`
+Method for finding the position of an agent in another agent's preferences. For example:
+```
+womanA.rankings = [4, 1, 5, 3, 2]
+
+findPositionInMatches(man1, womanA) == 1
+```
+This tries to find the agent in the other agent's **updated** preferences, so with something like EGS where preferences are deleted from lists, this will find the correct position from that.
 
 #### `findPositionInOriginalMatches(currentAgent: Agent, agentToFind: Agent): number`
+Same as `findPositionInMatches(...)` but uses the original preferences. This is for checking stability at the end of the algorithm.
 
 #### `getLastCharacter(name: string)`
+Retrieves the last letter of an agent name. E.g.
+```
+getLastCharacter("man1") == "1"
+```
+As all functions that take an agent as a string take the last character, this is exceedingly useful.
 
 #### `checkArrayEquality(a: Array<string>, b: Array<string>)`
+Compares equality of two arrays.
 
 #### `removeArrayFromArray(a: Array<Array<string>>, b: Array<string>)`
+Removes element Array of strings `b` from array of array of string, `a`. This is used for removing lines from `currentLines`.
 
 #### `changePreferenceStyle(preferenceList: Map<String, Array<String>>, person: string, position: number, style: string)`
+This is used to change the colour of preference in the animation. A Canvas colour interpretation system was implemented to read a particular string and draw the text of a certain colour.
+
+This method takes:
+- which side (this.group1CurrentPreferences(LHS)/this.group2CurrentPreferences(RHS))
+- which agent
+- which position of preferences to change colour
+- which colour to paint this preferences ("green", "red" or "grey")
+
+This works by replacing the current preference with `{<hex code of colour><preference id>}`. So, for example, to change 4 in `womanA`'s preference list to render green (#53D26F) as part of the animation:
+```
+group2CurrentPreferences = {
+     womanA: [1, 2, 4, 3, 5],
+     womanB: [5, 2, 4, 3, 1],
+     ...
+}
+
+this.changePreferenceStyle(this.group2CurrentPreferences, "A", 2, "green");
+
+this.group2CurrentPreferences == {
+     womanA: [1, 2, {#53D26F4}, 3, 5],
+     womanB: [5, 2, 4, 3, 1],
+     ...
+}
+```
+This new object would prompt the Canvas service to render 4 in womanA's preference list green.
 
 #### `checkStability(allMatches: Map<String, Array<String>>): boolean`
+Method to brute force check stability of a matching.
 
 #### `getLastMatch(currentAgent: String, agentMatches: Array<String>): number`
+Auxiliary method for checkStability to get the least liked match in an agent's preferences.
 
 #### `abstract match(): AlgorithmData`
+Abstract method implemented in child classes to perform algorithm logic and return the `algorithmData` object filled with commands.
 
 #### `run(numberOfAgents: number, numberOfGroup2Agents: number = numberOfAgents, preferences: Map<String, Array<String>>): AlgorithmData`
+Top level of `MatchingAlgorithm`: this is what's run from the Execution service in order to create agents, populate agents and run the algorithm. `algorithmData` is passed from `match()` to this, in order to be returned further again back to the Execution service.
