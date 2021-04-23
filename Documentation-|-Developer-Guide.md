@@ -27,6 +27,9 @@ To see all of the features of the app, have a look at the [User Guide](https://g
 - [Playback](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
 - [Canvas](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
 
+#### Algorithm Superclass Documentation
+- [MatchingAlgorithm](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts)
+
 #### Adding Problems
 To add problems, you'll need to create a new service that implements MatchingAlgorithm. The process is outlined in [How to Implement a New Problem](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm).
 
