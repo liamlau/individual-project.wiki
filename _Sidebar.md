@@ -59,12 +59,8 @@
 
 ## Research
 - [Angular](https://github.com/liamlau/individual-project/wiki/Research-%7C-Angular)
-- [Animation](https://github.com/liamlau/individual-project/wiki/Research-%7C-Animation)
 - [Web App Layout](https://github.com/liamlau/individual-project/wiki/Research-%7C-Web-App-Layout)
 - [Similar Apps](https://github.com/liamlau/individual-project/wiki/Research-%7C-Similar-Apps)
-- [Stable Matching Algorithm](https://github.com/liamlau/individual-project/wiki/Research-%7C-Stable-Matching-Algorithm)
-- [Hospital-Residents Algorithm](https://github.com/liamlau/individual-project/wiki/Research-%7C-Hospital-Residents-Algorithm)
-- [Continuous Integration](https://github.com/liamlau/individual-project/wiki/Research-%7C-Continuous-Integration)
 
 ## Meeting Notes
 #### Semester 1
