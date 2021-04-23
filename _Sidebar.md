@@ -50,7 +50,6 @@
     - [assets](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-assets)
     - [environments](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-environments)
     - [stylings](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-stylings)
-    - [Miscellaneous Files](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Code-%7C-src-%7C-Miscellaneous-Files)
 
 #### Testing
 - [Unit Testing](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Testing-%7C-Unit-Testing)
