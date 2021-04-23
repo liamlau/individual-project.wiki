@@ -102,25 +102,69 @@ The returned Object from `run()`. Once processed, should contain all information
 #### `stable: boolean`
 Boolean to denote stability: `false` == not stable, `true` == stable matching.
 
+<hr>
+
 ## Methods
 
 #### `initialise(numberOfAgents: number, numberOfGroup2Agents: number = numberOfAgents)`
+Resets all class attributes to their intended original values.
 
 #### `generateAgents()`
+Takes the number of agents (group1 and group2) and populates the `group1Agents` and `group2Agents` maps with empty agents with names. Group1 agents are named numerically (man1, man2, man3, ...), whereas Group2 agents are named alphabetically (womanA, womanB, womanC, ...).
 
 #### `generatePreferences()`
+Randomly shuffles the agents of the opposite group for every agent and fills in their `ranking` attribute using the line:
+```
+this.group1Agents.get(agent.name).ranking = Array.from((new Map(this.group2Agents)).values());
+```
 
 #### `populatePreferences(preferences: Map<String, Array<String>>)`
+Takes an argument, `preferences`, and uses that parameter to populate the agents. (system to allow user to edit preferences)
 
 #### `shuffle(array: Array<Object>)`
+Auxiliary function to shuffle an array.
 
 #### `getGroupRankings(agents: Map<String, Agent>): Map<String, Array<String>>`
+Returns the rankings of all agents of a particular group (group is passed in as parameter - group1Agents or group2Agents) as a Mapping.
 
 #### `clone(mapIn: Map<String, Array<String>>): Map<String, Array<String>>`
+Creates a deep copy of a map. Used in `update()` to ensure no shallow linking between variables when copying.
 
 #### `update(step: number, stepVariables?: Object)`
+The logging function used to populate the `commands` array in `algorithmData`.
+```
+let currentStep: Step = {
+    lineNumber: step,
+    freeAgents: Object.assign([], this.freeAgentsOfGroup1),
+    matches: new Map(),
+    stepVariables: stepVariables,
+    group1CurrentPreferences: this.clone(this.group1CurrentPreferences),
+    group2CurrentPreferences: this.clone(this.group2CurrentPreferences),
+    currentlySelectedAgents: JSON.parse(JSON.stringify(this.currentlySelectedAgents)),
+    currentLines: JSON.parse(JSON.stringify(this.currentLines)),
+    algorithmSpecificData: JSON.parse(JSON.stringify(this.algorithmSpecificData)),
+    relevantPreferences: JSON.parse(JSON.stringify(this.relevantPreferences)),
+}
+
+this.algorithmData.commands.push(currentStep);
+```
+This is all of the information required to render one Step/frame of the algorithm animation. Each attribute is explained in the [Algorithm Implementation Guide](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation).
+
+It was required to do `JSON.parse...`, `Object.assign`, and `clone(...)` in order to remove the linking of variables. Before, there existed a problem with shallow copies being made, so when a line such as:
+```
+preferencesAtThisTimeStep = this.group1CurrentPreferences
+```
+was run, at the end of execution, `preferencesAtThisTimeStep` would == `this.group1CurrentPreferences`, even long after assignment. This is due to, when assignment from one variable to another is done in TypeScript/JavaScript, only a reference to the variable is created - i.e. both referred to the same address, so even if I logged `this.group1CurrentPreferences` in line 2, it would change the logging unexpectedly.
 
 #### `getMatches(): Map<String, Array<String>>`
+Retrieves the matches between agents in the form of a map from the perspective of the group2 agents. I.e. (for SM):
+```
+matches = {
+    "womanA": "man4",
+    "womanB": "man1",
+    ...
+}
+```
 
 #### `findPositionInMatches(currentAgent: Agent, agentToFind: Agent): number`
 
