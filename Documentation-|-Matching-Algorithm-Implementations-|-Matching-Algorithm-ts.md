@@ -1,15 +1,23 @@
 The main container superclass all algorithms extend from. Contains common functions and attributes to act as a framework for animation.
 
 ## Instance Variables
-#### `group1Name: string`
+#### `abstract group1Name: string`
+Abstract variable for storing the name of the first (LHS) group. This will be defined in any subclass that extends from `MatchingAlgorithm`.
 
-#### `group2Name: string`
+#### `abstract group2Name: string`
+Abstract variable for storing the name of the second (RHS) group. This will be defined in any subclass that extends from `MatchingAlgorithm`.
 
 #### `numberOfAgents: number`
+Number of agents for the first (LHS) group. This is separate to `numberOfGroup2Agents` because these two variables can differ for the Hospitals/Residents Problem.
 
 #### `numberOfGroup2Agents: number`
+Number of agents for the second (RHS) group.
 
 #### `freeAgentsOfGroup1: Array<String>`
+An array of the free agents of the first group. We only check if all proposers are free, so freeAgents of group 2 is not required. This will be in the form of (for SM):
+```
+freeAgentsOfGroup1 = [man1, man2, man3...];
+```
 
 #### `group1Agents: Map<String, Agent>`
 
